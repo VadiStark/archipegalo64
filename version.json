@@ -19,5 +19,11 @@
    "tamano": 28311332,
    "sha256": "664a52ce817b91ca5e4408eae6c90e242bf5746f8ef6bee351b1164c457a49bd"
   }
+ },
+ "lanzador": {
+  "version": 2,
+  "archivo": "lanzador.pck",
+  "tamano": 68204,
+  "sha256": "b3512b56f933581cd83794dc4a3c4a5072d8d528744cd2120201e27e207b3dc7"
  }
 }
