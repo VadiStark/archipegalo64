@@ -1,11 +1,11 @@
 {
- "version": "0.16.2",
+ "version": "0.16.3",
  "pck": "juego.pck",
- "tamano": 16972860,
- "sha256": "41c41b0acee531167058d92e7259ce1dd9b437f3627c852c0e8e5a345d656547",
+ "tamano": 16973500,
+ "sha256": "c14c92c3781654546548acb88bebfd132140fd75362a46780a6b983cdf443f1c",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Al cavar, el hoyo ya no enseña el mar ni se queda vacío: se abre justo cuando sus paredes están listas · Ya no salen rayitas cuadradas alrededor de lo que cavas · La pared del hoyo sale enseguida (antes tardaba hasta 5 segundos) · Todo empieza pixelado (HD en Pausa → Ajustes), también la Tienda, la Mochila y tu personaje del menú · Las skins se compran tal cual están hechas: ya no se cambia el tono de piel",
+ "notas": "Al cavar, el hoyo ya no enseña el mar ni se queda vacío: se abre justo cuando sus paredes están listas · Ya no salen rayitas ni cuadros alrededor de lo que cavas · La pared del hoyo sale enseguida (antes tardaba hasta 5 segundos) · Todo empieza pixelado (HD en Pausa → Ajustes), también la Tienda, la Mochila y tu personaje del menú · Las skins se compran tal cual están hechas: ya no se cambia el tono de piel",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
