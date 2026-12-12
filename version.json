@@ -3,8 +3,8 @@
  "pck": "juego.pck",
  "tamano": 16952028,
  "sha256": "01bfe109644baa30c40d2b619ecdab39887d494896beb5c8195a5473151913bf",
- "servidor": "127.0.0.1",
- "servidor_nombre": "México",
+ "servidor": "3.140.222.166",
+ "servidor_nombre": "Estados Unidos",
  "notas": "Skins con Tienda (P) y Casillero (O) · 8 biomas nuevos con montañas, dunas y cañones · cada bioma da su material (nieve, arena roja, grava, barro) · Mochila nueva · arreglos en las cuevas",
  "motor": {
   "Windows": {
