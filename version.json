@@ -1,0 +1,22 @@
+{
+ "version": "0.16.0",
+ "pck": "juego.pck",
+ "tamano": 16923060,
+ "sha256": "fce49431eb4c213ae4e242a51e482ab31a3a255077191ac8ea3e80468747948d",
+ "servidor": "127.0.0.1",
+ "notas": "Skins con Tienda (P) y Casillero (O) · 8 biomas nuevos con montañas, dunas y cañones · cada bioma da su material (nieve, arena roja, grava, barro) · Mochila nueva · arreglos en las cuevas",
+ "motor": {
+  "Windows": {
+   "version": "4.7.2",
+   "archivo": "motor_windows.zip",
+   "tamano": 37890484,
+   "sha256": "708ecd446121059c841e5daa23f7db164de67889593ecb1c09152bf4f6026a5b"
+  },
+  "Linux": {
+   "version": "4.7.2",
+   "archivo": "motor_linux.zip",
+   "tamano": 28311332,
+   "sha256": "664a52ce817b91ca5e4408eae6c90e242bf5746f8ef6bee351b1164c457a49bd"
+  }
+ }
+}
