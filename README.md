@@ -7,7 +7,7 @@ Juego multijugador de supervivencia y creación con estilo de 64 bits: islas, cu
 1. Descarga el lanzador: [Archipelago64_lanzador.zip](https://github.com/VadiStark/archipegalo64/raw/main/Archipelago64_lanzador.zip)
 2. Descomprímelo y abre `Archipelago64.exe`.
 3. La primera vez descarga el juego; después se actualiza solo cuando sale una versión nueva.
-4. En el menú escribe tu nombre y dale **Conectar al servidor** (la dirección ya viene puesta).
+4. En el menú escribe tu nombre y dale **JUGAR**.
 
 ## Qué hay aquí
 
