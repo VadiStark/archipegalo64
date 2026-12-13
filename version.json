@@ -1,11 +1,11 @@
 {
- "version": "0.18.6",
+ "version": "0.19",
  "pck": "juego.pck",
- "tamano": 24247200,
- "sha256": "810afe32c8d1814298dd21a6a963eb7ffa1fdf6a6570d214e21bc71513e07373",
+ "tamano": 24271552,
+ "sha256": "72979069c1e5cb317b3b721d71ae88ccab83f65270d02cc955641a1d131827dd",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Los montones grandes que se quedan sin base se caen enteros · Los lagos de las cuevas y la lava de abajo con orilla lisa · La pala y el pico siempre cavan (ya no hay modo aplanar) · Sin letreros al traer la pala o el pico: nomás cavas",
+ "notas": "El mar inunda los túneles y las cuevas que conectas con él. · El agua de las cubetas corre por los túneles y cae en cascada. · Ahora puedes nadar bajo tierra. ¡Vigila tus burbujas de aire!",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
