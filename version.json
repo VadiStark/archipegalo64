@@ -1,11 +1,11 @@
 {
- "version": "0.22.3",
+ "version": "0.22.4",
  "pck": "juego.pck",
- "tamano": 24328208,
- "sha256": "14a6b0d9d959b544bbcac09da93880280fa4df13aa715e03077ab136631a7beb",
+ "tamano": 24467120,
+ "sha256": "3e90da94dba56026959cbae157fdb0e47367949105c594487a66775e19f7814b",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Puedes cavar con la mano: manten el clic sobre el terreno. · La mano tarda mucho mas que la pala y el pico. · Corteza con surcos y nudos, sin aumentar las texturas.",
+ "notas": "Islas perdidas llega con tres skins nuevas. · Cinder, Tide y Vesper cuestan 800 Perlas cada una. · Abre la Tienda con P y el Casillero con O.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
