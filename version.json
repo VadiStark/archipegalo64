@@ -1,11 +1,11 @@
 {
- "version": "0.18.3",
+ "version": "0.18.5",
  "pck": "juego.pck",
- "tamano": 23940236,
- "sha256": "d55805d7b543272590b32ceb08fe73d37976f687dbb19d3148bd6fc1b30d5772",
+ "tamano": 24239792,
+ "sha256": "6d67ef4957cd78c4a7f62b169a3e6e44cc6f8a1aa672d21e7d918b4ad39bded4",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "El fondo del mar ya no es plano: bancos de arena y dunas · Bosques de algas, rocas, pasto marino, corales y estrellas de mar · El suelo suelto tiembla y suelta polvito un segundo antes de caer",
+ "notas": "Skins nuevas en la Tienda: Arc Blue y Arc Red · Caídas: hasta 3 pisos sin daño; de 6 pisos para arriba te matan · Bajo el agua hay 10 burbujas de aire; sin aire pierdes vida · Al morir, todo lo que traías se queda tirado donde caíste · Todo se junta de 64 en 64, menos herramientas, cubetas y escudo · Si cavas alrededor de un árbol, se cae y suelta sus troncos · Al abrir una cueva cavando, entra la luz por el hoyo (ya no negro) · La pala ya no dice «nada que cavar» en un hoyo recién empezado · El agua y la lava llenan los hoyos hasta sus paredes, sin picos · La cámara ya no se aleja tanto",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
