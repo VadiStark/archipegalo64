@@ -1,11 +1,11 @@
 {
- "version": "0.17.0",
+ "version": "0.17.1",
  "pck": "juego.pck",
- "tamano": 17134048,
- "sha256": "db0be67fa156619cfa4a82c4db38071f2e4d91b7ad1da466ffebdfbde10e9258",
+ "tamano": 17214856,
+ "sha256": "7712363389b6a408f65a3b6ad85750e45a753ad52b787c360972931ceb47212a",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Mundo nuevo desde cero: islas de todos tamaños, biomas grandes y ríos · Empiezas sin nada: tala con la mano y en la mesa haz tus herramientas · Pasto alto, flores, hongos, rocas, troncos y cuevas en la costa · Lo que talas o se queda sin piso cae al suelo y lo recoges al pasar · Q tira un objeto y Ctrl+Q el montón, para regalárselo a otro jugador · Pico y pala nuevos, con animación de minar · Regresaron el Panel (R lo gira) y la Ventana · Ya puedes construir bajo el agua y ya no nadas en túneles secos · Arriba a la izquierda: coordenadas, altitud, rumbo y bioma (F3) · Tu nombre queda ligado a tu computadora: nadie más entra con él",
+ "notas": "Tu barra como Minecraft: lo nuevo entra primero y lo que se acaba sale · Al poner lo último de algo vuelves a Seleccionar (nada en 0) · E abre la Mochila, Tab enseña los jugadores y F usa (mesa, bote, puertas) · Para mover lo tuyo mantén el clic; un clic corto abre puertas y botones · Pico y pala agarrados de la punta del puño; mano nueva en Seleccionar · La madera y el metal tirados ya no son cubos y giran bien · Los montones de piedra ya no quedan huecos: ya no te caes adentro · Árboles y piedras sin suelo debajo se caen y sueltan lo suyo · La pala quita la capita de tierra que queda encima de la piedra · La música sale cada 10 a 20 minutos",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
