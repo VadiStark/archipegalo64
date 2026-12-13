@@ -1,11 +1,11 @@
 {
- "version": "0.20.1",
+ "version": "0.21",
  "pck": "juego.pck",
- "tamano": 24306368,
- "sha256": "bf8d523bc71fdeb53ef6243d8b12676b2d4048131db3b8f1d01014e1cb7b1f62",
+ "tamano": 24308144,
+ "sha256": "bb53cbd6dbb00b6bc7cf674aa2618ef6c4e628e7178cda22004a80d3585da641",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Ajusta por separado el volumen de la música y los sonidos. · Entra en Pausa y abre Ajustes. El 0 % silencia cada canal. · Tus niveles se guardan en esta computadora.",
+ "notas": "Mapa nuevo con islas, bosques, montañas y cuevas conectadas. · Se reinician construcciones, barcos, excavaciones y agua colocada. · Conservas tus objetos personales, skins y perlas. · Ajusta el volumen en Esc y luego en Ajustes.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
