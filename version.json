@@ -1,11 +1,11 @@
 {
- "version": "0.22.6",
+ "version": "0.22.7",
  "pck": "juego.pck",
- "tamano": 24472016,
- "sha256": "e2ae662160cb16cf18f81a22c68eff540f6f429d048d4513b51534a0ae50a55b",
+ "tamano": 24474464,
+ "sha256": "9b269f38f2b0bc3c6d4f3b91bb6932ef5ade4130485f0e85c19fc904ab68af50",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Palmeras con troncos curvos y hojas arqueadas. · F3 muestra los últimos 15 segundos de FPS, el mínimo y el promedio. · Las barras naranjas señalan las caídas de rendimiento.",
+ "notas": "Nueva barra de vida y casillas transparentes. · Fabrica cada pieza en la Mochila por 2 de metal. Da 25 de protección. · Con las cuatro piezas puedes llegar a 200 puntos. · Toca Tab o E para abrir la Mochila. Mantén Tab para ver jugadores. · Usa 1 a 6 para los objetos y 0 para la mano.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
