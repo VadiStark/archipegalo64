@@ -1,11 +1,11 @@
 {
- "version": "0.21.1",
+ "version": "0.22",
  "pck": "juego.pck",
- "tamano": 24309040,
- "sha256": "f38f1c6415407c4eaa2b87a20df56ad908482a84b4219431b12a1dee3d8017eb",
+ "tamano": 24313264,
+ "sha256": "28333572e5c687b28c17ead9cfc8ca1fa31a4cb796c0013189399033b7aea048",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Los perfiles autorizados pueden cambiar de modo en la Mochila. · El juego recuerda tu modo cuando vuelves a entrar.",
+ "notas": "El agua deja ver el fondo y lo que hay al sumergirse. · La lava permite distinguir el terreno cercano. · Los canales reciben agua al excavar y se vacian al retirar fuentes. · Mejoras de flujo y formacion de nuevas fuentes.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
