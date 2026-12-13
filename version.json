@@ -1,11 +1,11 @@
 {
- "version": "0.18.5",
+ "version": "0.18.6",
  "pck": "juego.pck",
- "tamano": 24239792,
- "sha256": "6d67ef4957cd78c4a7f62b169a3e6e44cc6f8a1aa672d21e7d918b4ad39bded4",
+ "tamano": 24247200,
+ "sha256": "810afe32c8d1814298dd21a6a963eb7ffa1fdf6a6570d214e21bc71513e07373",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Skins nuevas en la Tienda: Arc Blue y Arc Red · Caídas: hasta 3 pisos sin daño; de 6 pisos para arriba te matan · Bajo el agua hay 10 burbujas de aire; sin aire pierdes vida · Al morir, todo lo que traías se queda tirado donde caíste · Todo se junta de 64 en 64, menos herramientas, cubetas y escudo · Si cavas alrededor de un árbol, se cae y suelta sus troncos · Al abrir una cueva cavando, entra la luz por el hoyo (ya no negro) · La pala ya no dice «nada que cavar» en un hoyo recién empezado · El agua y la lava llenan los hoyos hasta sus paredes, sin picos · La cámara ya no se aleja tanto",
+ "notas": "Los montones grandes que se quedan sin base se caen enteros · Los lagos de las cuevas y la lava de abajo con orilla lisa · La pala y el pico siempre cavan (ya no hay modo aplanar) · Sin letreros al traer la pala o el pico: nomás cavas",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
