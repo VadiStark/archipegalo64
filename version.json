@@ -1,11 +1,11 @@
 {
- "version": "0.21",
+ "version": "0.21.1",
  "pck": "juego.pck",
- "tamano": 24308144,
- "sha256": "bb53cbd6dbb00b6bc7cf674aa2618ef6c4e628e7178cda22004a80d3585da641",
+ "tamano": 24309040,
+ "sha256": "f38f1c6415407c4eaa2b87a20df56ad908482a84b4219431b12a1dee3d8017eb",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Mapa nuevo con islas, bosques, montañas y cuevas conectadas. · Se reinician construcciones, barcos, excavaciones y agua colocada. · Conservas tus objetos personales, skins y perlas. · Ajusta el volumen en Esc y luego en Ajustes.",
+ "notas": "Los perfiles autorizados pueden cambiar de modo en la Mochila. · El juego recuerda tu modo cuando vuelves a entrar.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
