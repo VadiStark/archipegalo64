@@ -1,11 +1,11 @@
 {
- "version": "0.18.2",
+ "version": "0.18.3",
  "pck": "juego.pck",
- "tamano": 23923332,
- "sha256": "56b80ff8059eae3a5e75332bd0be6c2c0fd7a2049abd2bcaeb8fe96be4ea4ecd",
+ "tamano": 23940236,
+ "sha256": "d55805d7b543272590b32ceb08fe73d37976f687dbb19d3148bd6fc1b30d5772",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "El suelo que se queda flotando al cavar se cae (sin soltar objetos) · Con algo en la mano, E lo guarda sin abrir la Mochila · La cámara ya no se aleja tanto · El mar regresa a su textura de antes · Las olas solo se oyen cerca del mar",
+ "notas": "El fondo del mar ya no es plano: bancos de arena y dunas · Bosques de algas, rocas, pasto marino, corales y estrellas de mar · El suelo suelto tiembla y suelta polvito un segundo antes de caer",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
