@@ -1,11 +1,11 @@
 {
- "version": "0.20",
+ "version": "0.20.1",
  "pck": "juego.pck",
- "tamano": 24299200,
- "sha256": "4330142efd3a8975451fa8bd1806ddcda62a2203815a058b1ca8d39a90e68dc0",
+ "tamano": 24306368,
+ "sha256": "bf8d523bc71fdeb53ef6243d8b12676b2d4048131db3b8f1d01014e1cb7b1f62",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Nuevos mundos con bosques, selvas, montañas y cañones. · Explora galerías con enredaderas y cristales de distintos colores. · Tu mundo guardado conserva el terreno y las construcciones. · El fondo marino ya te sostiene al nadar o bajar en vuelo.",
+ "notas": "Ajusta por separado el volumen de la música y los sonidos. · Entra en Pausa y abre Ajustes. El 0 % silencia cada canal. · Tus niveles se guardan en esta computadora.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
