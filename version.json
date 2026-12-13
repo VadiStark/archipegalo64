@@ -1,11 +1,11 @@
 {
- "version": "0.22",
+ "version": "0.22.1",
  "pck": "juego.pck",
- "tamano": 24313264,
- "sha256": "28333572e5c687b28c17ead9cfc8ca1fa31a4cb796c0013189399033b7aea048",
+ "tamano": 24320720,
+ "sha256": "2edbbb60892bd0f6d9717872ff3ed351f25a8012d3b7fbc2b014037e6a01d0b5",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "El agua deja ver el fondo y lo que hay al sumergirse. · La lava permite distinguir el terreno cercano. · Los canales reciben agua al excavar y se vacian al retirar fuentes. · Mejoras de flujo y formacion de nuevas fuentes.",
+ "notas": "Mejores animaciones al minar, nadar y brincar. · Los movimientos se ven entre jugadores en linea. · Los arboles tienen colision ajustada a troncos y copas. · Recoge el escudo para moverlo y usa E para guardarlo. · El circulo del escudo desaparece al dejar de colocarlo. · Mejoras al entrar al mundo por primera vez.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
