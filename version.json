@@ -1,11 +1,11 @@
 {
- "version": "0.16.3",
+ "version": "0.17.0",
  "pck": "juego.pck",
- "tamano": 16973500,
- "sha256": "c14c92c3781654546548acb88bebfd132140fd75362a46780a6b983cdf443f1c",
+ "tamano": 17134048,
+ "sha256": "db0be67fa156619cfa4a82c4db38071f2e4d91b7ad1da466ffebdfbde10e9258",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Al cavar, el hoyo ya no enseña el mar ni se queda vacío: se abre justo cuando sus paredes están listas · Ya no salen rayitas ni cuadros alrededor de lo que cavas · La pared del hoyo sale enseguida (antes tardaba hasta 5 segundos) · Todo empieza pixelado (HD en Pausa → Ajustes), también la Tienda, la Mochila y tu personaje del menú · Las skins se compran tal cual están hechas: ya no se cambia el tono de piel",
+ "notas": "Mundo nuevo desde cero: islas de todos tamaños, biomas grandes y ríos · Empiezas sin nada: tala con la mano y en la mesa haz tus herramientas · Pasto alto, flores, hongos, rocas, troncos y cuevas en la costa · Lo que talas o se queda sin piso cae al suelo y lo recoges al pasar · Q tira un objeto y Ctrl+Q el montón, para regalárselo a otro jugador · Pico y pala nuevos, con animación de minar · Regresaron el Panel (R lo gira) y la Ventana · Ya puedes construir bajo el agua y ya no nadas en túneles secos · Arriba a la izquierda: coordenadas, altitud, rumbo y bioma (F3) · Tu nombre queda ligado a tu computadora: nadie más entra con él",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
