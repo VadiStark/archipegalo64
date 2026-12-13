@@ -21,9 +21,9 @@
   }
  },
  "lanzador": {
-  "version": 2,
+  "version": 3,
   "archivo": "lanzador.pck",
-  "tamano": 68204,
-  "sha256": "b3512b56f933581cd83794dc4a3c4a5072d8d528744cd2120201e27e207b3dc7"
+  "tamano": 68928,
+  "sha256": "63a928f51a9a28a2dd6303f9909b89e0a29ec9c2ae73ecce1ad0374fbe88c6dc"
  }
 }
