@@ -1,11 +1,11 @@
 {
- "version": "0.18.1",
+ "version": "0.18.2",
  "pck": "juego.pck",
- "tamano": 23893796,
- "sha256": "a1c9658efae79d37cb5df0daa5a0654b2cf56a9961c5fe33d288417ce523a5dd",
+ "tamano": 23923332,
+ "sha256": "56b80ff8059eae3a5e75332bd0be6c2c0fd7a2049abd2bcaeb8fe96be4ea4ecd",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Rook con la cabeza, el torso, los brazos y las piernas bien pegados · Íconos arreglados: ventana, muelle, cimiento y piezas de piedra o metal · La vista previa al poner ventanas ya no parpadea · Si mueres ya no sale el aviso de cómo empezar",
+ "notas": "El suelo que se queda flotando al cavar se cae (sin soltar objetos) · Con algo en la mano, E lo guarda sin abrir la Mochila · La cámara ya no se aleja tanto · El mar regresa a su textura de antes · Las olas solo se oyen cerca del mar",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
