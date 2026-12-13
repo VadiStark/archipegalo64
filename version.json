@@ -1,11 +1,11 @@
 {
- "version": "0.22.5",
+ "version": "0.22.6",
  "pck": "juego.pck",
- "tamano": 24468480,
- "sha256": "fa8d6980972853b42c09b358d25f9ede44832a15b52fe6fac4ffe60ea2f11fe1",
+ "tamano": 24472016,
+ "sha256": "e2ae662160cb16cf18f81a22c68eff540f6f429d048d4513b51534a0ae50a55b",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Más fluidez al apuntar después de cavar y poner tierra. · El círculo de excavación sigue el terreno con menos cálculos. · Cinder, Tide y Vesper ya están en la Tienda por 800 Perlas cada una.",
+ "notas": "Palmeras con troncos curvos y hojas arqueadas. · F3 muestra los últimos 15 segundos de FPS, el mínimo y el promedio. · Las barras naranjas señalan las caídas de rendimiento.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
