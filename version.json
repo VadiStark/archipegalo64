@@ -1,11 +1,11 @@
 {
- "version": "0.18",
+ "version": "0.18.1",
  "pck": "juego.pck",
- "tamano": 23909692,
- "sha256": "56df7fcff43a4d1a4a32842eeb1a74ed921e2508903d253de68c0d79095bb02d",
+ "tamano": 23893796,
+ "sha256": "a1c9658efae79d37cb5df0daa5a0654b2cf56a9961c5fe33d288417ce523a5dd",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Rook: el personaje con el que todos empiezan · Las skins de antes se retiraron y se te regresan tus Perlas · Pantalla nueva: tu isla y la hora arriba, barra de vida y barra rápida · Mochila nueva: tu personaje, inventario y botón Ordenar · Montones de hasta 64; si ya no cabe, se queda en el suelo · Herramientas, muebles, antorchas e íconos nuevos · Texturas nuevas para construir · Cielo nuevo: nubes, sol, luna y estrellas, y el mar con olas · Flores y hongos nuevos · Al abrir el juego ya no sale ningún logo",
+ "notas": "Rook con la cabeza, el torso, los brazos y las piernas bien pegados · Íconos arreglados: ventana, muelle, cimiento y piezas de piedra o metal · La vista previa al poner ventanas ya no parpadea · Si mueres ya no sale el aviso de cómo empezar",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
