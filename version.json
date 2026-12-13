@@ -1,11 +1,11 @@
 {
- "version": "0.19",
+ "version": "0.20",
  "pck": "juego.pck",
- "tamano": 24271552,
- "sha256": "72979069c1e5cb317b3b721d71ae88ccab83f65270d02cc955641a1d131827dd",
+ "tamano": 24299200,
+ "sha256": "4330142efd3a8975451fa8bd1806ddcda62a2203815a058b1ca8d39a90e68dc0",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "El mar inunda los túneles y las cuevas que conectas con él. · El agua de las cubetas corre por los túneles y cae en cascada. · Ahora puedes nadar bajo tierra. ¡Vigila tus burbujas de aire!",
+ "notas": "Nuevos mundos con bosques, selvas, montañas y cañones. · Explora galerías con enredaderas y cristales de distintos colores. · Tu mundo guardado conserva el terreno y las construcciones. · El fondo marino ya te sostiene al nadar o bajar en vuelo.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
