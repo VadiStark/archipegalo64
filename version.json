@@ -1,11 +1,11 @@
 {
- "version": "0.22.1",
+ "version": "0.22.2",
  "pck": "juego.pck",
- "tamano": 24320720,
- "sha256": "2edbbb60892bd0f6d9717872ff3ed351f25a8012d3b7fbc2b014037e6a01d0b5",
+ "tamano": 24322400,
+ "sha256": "5d3f0be11134ea5718da3724f77f0ea6df59dfa26280a50b2f7d2566d4f0351f",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Mejores animaciones al minar, nadar y brincar. · Los movimientos se ven entre jugadores en linea. · Los arboles tienen colision ajustada a troncos y copas. · Recoge el escudo para moverlo y usa E para guardarlo. · El circulo del escudo desaparece al dejar de colocarlo. · Mejoras al entrar al mundo por primera vez.",
+ "notas": "La herramienta en tu mano se conserva al apagar el Modo creativo. · Cambiar de modo no duplica las herramientas.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
