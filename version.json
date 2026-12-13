@@ -1,11 +1,11 @@
 {
- "version": "0.17.2",
+ "version": "0.18",
  "pck": "juego.pck",
- "tamano": 21450048,
- "sha256": "938b2d563ffff413e93e3688c42131f4086193665b1c8144e45f1597b566afdb",
+ "tamano": 23909692,
+ "sha256": "56df7fcff43a4d1a4a32842eeb1a74ed921e2508903d253de68c0d79095bb02d",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Barra de vida: te lastiman las caídas, los golpes, ahogarte y la lava · Si mueres, lo que traes se queda tirado y reapareces en la playa · En la lava te hundes, nadas lento y todo se ve naranja · Lo que cavas cae al piso; lo igual cercano se junta (x2, x3... x64) · La pala ya quita toda la tierra que queda encima de la piedra · Todo lo que traes en la mano va en la punta del puño · 14 canciones nuevas, con 10 minutos de silencio entre una y otra · De noche, a lo lejos... algo te está mirando",
+ "notas": "Rook: el personaje con el que todos empiezan · Las skins de antes se retiraron y se te regresan tus Perlas · Pantalla nueva: tu isla y la hora arriba, barra de vida y barra rápida · Mochila nueva: tu personaje, inventario y botón Ordenar · Montones de hasta 64; si ya no cabe, se queda en el suelo · Herramientas, muebles, antorchas e íconos nuevos · Texturas nuevas para construir · Cielo nuevo: nubes, sol, luna y estrellas, y el mar con olas · Flores y hongos nuevos · Al abrir el juego ya no sale ningún logo",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
