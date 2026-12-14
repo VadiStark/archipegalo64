@@ -1,11 +1,11 @@
 {
- "version": "0.23.18",
+ "version": "0.23.19",
  "pck": "juego.pck",
- "tamano": 24760704,
- "sha256": "2f0bd688274f14bba724db72d4a7b628a7b208bd300df3694a082638d33812ba",
+ "tamano": 25050272,
+ "sha256": "7c99a3c2042b89ee5e9825ed9f87d6339665ae97fa77f30aaa8d97e6f444dc18",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Hay vacas en las praderas. · Haz clic en una vaca con la mano vacía y recoge la costilla. · Haz un hornillo en la mesa y colócalo en el suelo. · El hornillo cierra la rejilla y asa una costilla a la vez. · Pulsa F para asar la costilla o retirar la que ya está lista. · Pulsa H para comer. · Al agacharte con Ctrl, las piernas conservan su tamaño. · Hollow solo aparece de vez en cuando entre la niebla.",
+ "notas": "Zombis y vampiros aparecen de noche y en cuevas oscuras. · Si miras a un vampiro dormido, despertará y volará hacia ti. · Aparta la mirada tres segundos para que vuelva a dormir. · Ilumina las cuevas para evitar nuevas apariciones. · La luz del sol quema a los monstruos. · Apunta y haz clic con la mano vacía para golpear.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
