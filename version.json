@@ -1,11 +1,11 @@
 {
- "version": "0.23.11",
+ "version": "0.23.12",
  "pck": "juego.pck",
- "tamano": 24545664,
- "sha256": "827227e132e2d3e9afd4acc0bc7afa34b01f68a6626b8e1f95536848d8c85829",
+ "tamano": 24545696,
+ "sha256": "94c172ab22623eca2bcef12bec62173164a8dcf3b020cc2457af034a88d81291",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Al soltar el clic ya no se acumulan cortes de tierra. · Los derrumbes tienen un sonido distinto al de la pala. · En Ajustes elige distancia de visión Baja, Media o Alta. · La distancia se guarda por equipo y es independiente de F2.",
+ "notas": "Al reconectar, el terreno ya no tapa los huecos excavados.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
