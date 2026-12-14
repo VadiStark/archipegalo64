@@ -1,11 +1,11 @@
 {
- "version": "0.23.25",
+ "version": "0.23.26",
  "pck": "juego.pck",
- "tamano": 24649424,
- "sha256": "d4d12895deb1f689da02f0f68c5a311420a0e63d008c2b84f7b054cc3c06e854",
+ "tamano": 24659120,
+ "sha256": "2aa9670659ff304ad5df34f94979cd7ff3fc45cb75098dc5768150c1c5b75477",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Dos marionetas nuevas. El Bufón de Cobre y la Náufraga. · Pueden aparecer de noche o en cuevas oscuras. · Si te acercas, se tensan sus hilos y se levantan. · Al derrotarlas se rompen los hilos y caen al suelo. · Retiramos la ciudad y sus 11 objetos. Se respalda tu mundo. · En nuevas partidas, la isla del este cambia según la semilla.",
+ "notas": "Algunas costas y laderas guardan rastros de otros tiempos. · La ubicación depende de la semilla del planeta.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
