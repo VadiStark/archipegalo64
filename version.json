@@ -1,11 +1,11 @@
 {
- "version": "0.23.4",
+ "version": "0.23.5",
  "pck": "juego.pck",
- "tamano": 24512832,
- "sha256": "ee221b3c2f48092822361fb348ffbbe83c3810e206f61e8b1527f4646debf0c2",
+ "tamano": 24513040,
+ "sha256": "89adcefd80a3683bc270eb52c0a1fb8179301758122dbc9fdd3f18de602f6c21",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Menos retraso al cavar debajo de montones de tierra. · El pico y la pala completan el golpe al mantener el clic. · Nuevas brazadas y patadas al nadar y bucear. · Al aparecer buscas suelo firme, lejos de la tierra acumulada. · Si quedas enterrado en supervivencia, tienes un segundo para salir. · Después pierdes 20 de vida por segundo hasta quedar libre.",
+ "notas": "La vida y la comida ahora están juntas sobre la barra rápida. · La parte azul indica cuánta armadura te queda. · Bajo el agua, tres burbujas te avisan cuando queda poco aire. · Al volver a respirar, las burbujas desaparecen.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
