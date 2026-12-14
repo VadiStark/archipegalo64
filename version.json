@@ -1,11 +1,11 @@
 {
- "version": "0.22.8",
+ "version": "0.22.9",
  "pck": "juego.pck",
- "tamano": 24447648,
- "sha256": "fbece930a3331b395182dd5d2fb893fe5e47a11464ffda19fcff46cc40e53d7f",
+ "tamano": 24450368,
+ "sha256": "fdb63232ec37c15b0d3ddeb266e489cc6208da4a8311c68bdbd0f50db6bbdf7b",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "E abre la Mochila. Mantén Tab para ver a los jugadores. · La mano vuelve al 1 y los objetos ocupan las teclas 2 a 7. · Las ventanas muestran el marco y el vidrio antes de colocarlas. · Nueva letra en el juego y en el lanzador.",
+ "notas": "La lava tiene costra oscura y grietas de fuego en movimiento. · En Supervivencia, la lava quema al tocarla o caer en ella. · La armadura absorbe el daño antes que la vida. · Los demás ven las llamas. El agua las apaga. · Retiramos los cristales de prueba de las cuevas.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
