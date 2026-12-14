@@ -1,11 +1,11 @@
 {
- "version": "0.23.5",
+ "version": "0.23.6",
  "pck": "juego.pck",
- "tamano": 24513040,
- "sha256": "89adcefd80a3683bc270eb52c0a1fb8179301758122dbc9fdd3f18de602f6c21",
+ "tamano": 24519040,
+ "sha256": "a23e38f37659859e45830081fcd6204926ef4040b4d1e8804e6799c30ac47e0f",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "La vida y la comida ahora están juntas sobre la barra rápida. · La parte azul indica cuánta armadura te queda. · Bajo el agua, tres burbujas te avisan cuando queda poco aire. · Al volver a respirar, las burbujas desaparecen.",
+ "notas": "Corregido el piso invisible al abrir un hoyo grande. · Menos demora al cavar y al comprobar si la tierra tiene apoyo. · Raíces unidas al tronco y menos triángulos en los árboles. · F3 muestra cuánto tardan el dibujo y el terreno.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
