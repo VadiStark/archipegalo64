@@ -1,11 +1,11 @@
 {
- "version": "0.23.8",
+ "version": "0.23.9",
  "pck": "juego.pck",
- "tamano": 24530720,
- "sha256": "f829469956223225a2136ddaa2c129eaf1134e303eb7bc331df005f7045d4a4e",
+ "tamano": 24542080,
+ "sha256": "66a95d68185e89fd12689f06419fa317aa1b0b6df97c9dbdb864ea2d873c757d",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Menos trabajo al cavar en zonas con muchos hoyos. · Los golpes de varios jugadores comparten cálculos del terreno. · El polvo del pico se dibuja en grupos. · F3 marca el pico de tiempo de los últimos 15 segundos.",
+ "notas": "Un velero animado te acompaña al entrar al mundo. · La pantalla indica cuándo conectas y cuándo se prepara la isla. · Las barras aparecen al entrar en la partida.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
