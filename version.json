@@ -1,11 +1,11 @@
 {
- "version": "0.23.20",
+ "version": "0.23.21",
  "pck": "juego.pck",
- "tamano": 25129520,
- "sha256": "2cb138b76095caac3d8113b967bf186384c9f672666b56c12095b1f24872c1f9",
+ "tamano": 25134016,
+ "sha256": "6706e2893789bf4f036182e717b1dbc5f7b8531b42f68727188ade49ea979a07",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Los zombis gruñen cuando se acercan. · Escucha al vampiro respirar, despertar y desplegar sus alas. · El sonido indica de qué lado se acercan los monstruos.",
+ "notas": "En las cuevas, el fondo queda oscuro mientras carga la roca. · Las entradas al exterior conservan la luz natural. · La lava incandescente quita vida más rápido. · El agua y la lava siguen visibles al girar la cámara. · Mantén Shift para frenar al borde de un precipicio. · F4 oculta o muestra la interfaz durante la partida.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
