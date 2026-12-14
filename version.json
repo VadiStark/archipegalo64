@@ -1,11 +1,11 @@
 {
- "version": "0.23.15",
+ "version": "0.23.16",
  "pck": "juego.pck",
- "tamano": 24556512,
- "sha256": "c622601894a187826b729d2fdf525010b0c550a001df87f3760fa67a8405d0e4",
+ "tamano": 24558800,
+ "sha256": "86604efd0b932668e9d99b4b3c719ce1a919835e5ceb077a0ca540698bdcfd5a",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "El marcador de pico y pala sigue el terreno y el corte. · Al poner material, rellenas el hueco y luego subes por capas. · Cada bioma tiene árboles y plantas más fáciles de reconocer. · Las vetas de metal que parecían pinos ahora se ven como rocas.",
+ "notas": "Al mover con E, vuelves a la mano después de colocar el objeto. · Barra rápida más compacta, con la mano separada. · Una sola línea de ayuda junto a la barra, sin avisos repetidos. · La vida, la comida y el aire dejan más espacio para ver el mundo. · Menos trabajo al apuntar y al recorrer la ciudad. · Se liberan las texturas del cielo al volver a entrar al mundo.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
