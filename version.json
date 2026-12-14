@@ -1,11 +1,11 @@
 {
- "version": "0.23.23",
+ "version": "0.23.24",
  "pck": "juego.pck",
- "tamano": 25160000,
- "sha256": "128173cbcc676e0c203e5c1ee6e48b333ad4f4aaba4900c72028324c8e2fca74",
+ "tamano": 25167136,
+ "sha256": "18110f1e60b2ab2ff24fd10554e5a70c366d390cd4a04be2a7ff23f482200563",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "La lava de cubeta fluye con orillas suaves y caídas continuas. · El océano tiene bancos de arena, canales y fosas de hasta 30 m. · Se protege el fondo junto a las construcciones y cortes previos. · Ahora las vacas aparecen en manadas sobre pasto iluminado.",
+ "notas": "Los pisos y muros encajan parejos al cerrar las esquinas. · Al salir de la lava, ardes 4 segundos más. · El agua apaga las llamas al instante, con un siseo y vapor. · La madera de los árboles queda sobre el suelo incluso en pendientes. · Rotan las 14 canciones con 10 minutos de silencio entre ellas.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
