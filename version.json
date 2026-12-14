@@ -1,11 +1,11 @@
 {
- "version": "0.23.17",
+ "version": "0.23.18",
  "pck": "juego.pck",
- "tamano": 24567168,
- "sha256": "136c786fccb865204fd4cdc6a496a634061fac8a5fc4406711fad424c64067f2",
+ "tamano": 24760704,
+ "sha256": "2f0bd688274f14bba724db72d4a7b628a7b208bd300df3694a082638d33812ba",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "En tierra, mantén Ctrl y camina agachado a media velocidad sin ruido. · Al cavar en horizontal ya no saltas a la superficie. · En cuevas oscuras apenas se distinguen las paredes cercanas. · El agua de los pozos de playa se ve desde arriba y desde abajo. · Ya puedes apartarte si te atoras junto a una columna de piedra. · Hollow desaparece tres segundos después de que lo ves.",
+ "notas": "Hay vacas en las praderas. · Haz clic en una vaca con la mano vacía y recoge la costilla. · Haz un hornillo en la mesa y colócalo en el suelo. · El hornillo cierra la rejilla y asa una costilla a la vez. · Pulsa F para asar la costilla o retirar la que ya está lista. · Pulsa H para comer. · Al agacharte con Ctrl, las piernas conservan su tamaño. · Hollow solo aparece de vez en cuando entre la niebla.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
