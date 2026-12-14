@@ -1,11 +1,11 @@
 {
- "version": "0.23.14",
+ "version": "0.23.15",
  "pck": "juego.pck",
- "tamano": 24553232,
- "sha256": "adca4e05ae96bd8abe665581c466977cb6199e3ab2bd779ae00d2d4a1545f9b5",
+ "tamano": 24556512,
+ "sha256": "c622601894a187826b729d2fdf525010b0c550a001df87f3760fa67a8405d0e4",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Las paredes se unen al ras por ambos lados, incluso al girarlas. · La vista previa ya no invade la pared de al lado. · Las esquinas de los paneles se cierran en diagonal. · Al mirar hacia arriba desde un pozo se ve el agua que cae. · Toca E para la mochila o mantenla sobre un objeto para moverlo. · El clic usa y coloca objetos. Pulsa 1 para guardarlos.",
+ "notas": "El marcador de pico y pala sigue el terreno y el corte. · Al poner material, rellenas el hueco y luego subes por capas. · Cada bioma tiene árboles y plantas más fáciles de reconocer. · Las vetas de metal que parecían pinos ahora se ven como rocas.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
