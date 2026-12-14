@@ -1,11 +1,11 @@
 {
- "version": "0.23.12",
+ "version": "0.23.13",
  "pck": "juego.pck",
- "tamano": 24545696,
- "sha256": "94c172ab22623eca2bcef12bec62173164a8dcf3b020cc2457af034a88d81291",
+ "tamano": 24546320,
+ "sha256": "f4fba2739196b583cc4601e4a551b4b550fc2308cf9ffb32ac53719bc8eee3ea",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Al reconectar, el terreno ya no tapa los huecos excavados.",
+ "notas": "Los terrones salen al golpear, sin esperar a la red. · Los derrumbes ya no repiten el polvo de la excavación. · El servidor envía el corte antes de calcular los derrumbes. · Al reconectar, el terreno ya no tapa los huecos excavados.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
