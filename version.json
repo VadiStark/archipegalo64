@@ -1,11 +1,11 @@
 {
- "version": "0.23.19",
+ "version": "0.23.20",
  "pck": "juego.pck",
- "tamano": 25050272,
- "sha256": "7c99a3c2042b89ee5e9825ed9f87d6339665ae97fa77f30aaa8d97e6f444dc18",
+ "tamano": 25129520,
+ "sha256": "2cb138b76095caac3d8113b967bf186384c9f672666b56c12095b1f24872c1f9",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Zombis y vampiros aparecen de noche y en cuevas oscuras. · Si miras a un vampiro dormido, despertará y volará hacia ti. · Aparta la mirada tres segundos para que vuelva a dormir. · Ilumina las cuevas para evitar nuevas apariciones. · La luz del sol quema a los monstruos. · Apunta y haz clic con la mano vacía para golpear.",
+ "notas": "Los zombis gruñen cuando se acercan. · Escucha al vampiro respirar, despertar y desplegar sus alas. · El sonido indica de qué lado se acercan los monstruos.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
