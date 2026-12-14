@@ -1,11 +1,11 @@
 {
- "version": "0.23.2",
+ "version": "0.23.3",
  "pck": "juego.pck",
- "tamano": 24496592,
- "sha256": "eeca94c69c17abb09578bb20a409b1bf4e749b585f047a42c54712cade6638ce",
+ "tamano": 24503104,
+ "sha256": "cb732ea3af9d6be113e787b66c89f16a7bcba6cc64d2f3e8018a3bf52fb344a4",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Las nubes se mueven por capas y cambian con el viento. · Los animales y arbustos dejan de parpadear a media distancia. · Ordenar y las comidas aparecen en la pestaña Mochila. · En próximas versiones verás el botón Actualizar y volver. · El juego comprueba la descarga, se reinicia y vuelve a entrar. · Si la conexión se corta, puedes reintentar desde el juego.",
+ "notas": "Menos tirones al cavar varios jugadores en la misma zona. · Sin herramientas, pulsa 1 y mantén el clic para cavar a mano. · Cada corte avanza 20 cm. La piedra tarda más que la tierra. · El piso ya no parpadea al coincidir con el cimiento. · Al seleccionar una pieza se conserva su textura y sus grietas.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
