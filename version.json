@@ -1,11 +1,11 @@
 {
- "version": "0.23.21",
+ "version": "0.23.22",
  "pck": "juego.pck",
- "tamano": 25134016,
- "sha256": "6706e2893789bf4f036182e717b1dbc5f7b8531b42f68727188ade49ea979a07",
+ "tamano": 25140576,
+ "sha256": "e05352aaeecca3d72c8b9f15857b6ae2beef1496b2b498dd8a5278dbdb966ecb",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "En las cuevas, el fondo queda oscuro mientras carga la roca. · Las entradas al exterior conservan la luz natural. · La lava incandescente quita vida más rápido. · El agua y la lava siguen visibles al girar la cámara. · Mantén Shift para frenar al borde de un precipicio. · F4 oculta o muestra la interfaz durante la partida.",
+ "notas": "Al caer, los zombis y los vampiros se deshacen en polvo. · Los monstruos bajan por los desniveles y evitan quedarse flotando.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
