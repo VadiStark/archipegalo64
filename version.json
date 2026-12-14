@@ -1,11 +1,11 @@
 {
- "version": "0.23",
+ "version": "0.23.2",
  "pck": "juego.pck",
- "tamano": 24482144,
- "sha256": "b79b564d79ada747828a9cf574e1f73481c8753590525dc6167fbb7ec70772ae",
+ "tamano": 24496592,
+ "sha256": "eeca94c69c17abb09578bb20a409b1bf4e749b585f047a42c54712cade6638ce",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "El clima cambia con lluvia, tormentas, niebla y nieve. · Hay liebres, capibaras, peces y murciélagos. · En Supervivencia, fíjate en la barra junto a la manzana. · Usa G junto a un arbusto con bayas o un pez para recogerlo. · Pulsa H para comer o elige tu comida en la Mochila con E. · Si te quedas sin comida y la barra llega a cero, pierdes vida.",
+ "notas": "Las nubes se mueven por capas y cambian con el viento. · Los animales y arbustos dejan de parpadear a media distancia. · Ordenar y las comidas aparecen en la pestaña Mochila. · En próximas versiones verás el botón Actualizar y volver. · El juego comprueba la descarga, se reinicia y vuelve a entrar. · Si la conexión se corta, puedes reintentar desde el juego.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
