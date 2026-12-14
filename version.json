@@ -1,11 +1,11 @@
 {
- "version": "0.22.9",
+ "version": "0.23",
  "pck": "juego.pck",
- "tamano": 24450368,
- "sha256": "fdb63232ec37c15b0d3ddeb266e489cc6208da4a8311c68bdbd0f50db6bbdf7b",
+ "tamano": 24482144,
+ "sha256": "b79b564d79ada747828a9cf574e1f73481c8753590525dc6167fbb7ec70772ae",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "La lava tiene costra oscura y grietas de fuego en movimiento. · En Supervivencia, la lava quema al tocarla o caer en ella. · La armadura absorbe el daño antes que la vida. · Los demás ven las llamas. El agua las apaga. · Retiramos los cristales de prueba de las cuevas.",
+ "notas": "El clima cambia con lluvia, tormentas, niebla y nieve. · Hay liebres, capibaras, peces y murciélagos. · En Supervivencia, fíjate en la barra junto a la manzana. · Usa G junto a un arbusto con bayas o un pez para recogerlo. · Pulsa H para comer o elige tu comida en la Mochila con E. · Si te quedas sin comida y la barra llega a cero, pierdes vida.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
