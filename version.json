@@ -1,11 +1,11 @@
 {
- "version": "0.23.3",
+ "version": "0.23.4",
  "pck": "juego.pck",
- "tamano": 24503104,
- "sha256": "cb732ea3af9d6be113e787b66c89f16a7bcba6cc64d2f3e8018a3bf52fb344a4",
+ "tamano": 24512832,
+ "sha256": "ee221b3c2f48092822361fb348ffbbe83c3810e206f61e8b1527f4646debf0c2",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Menos tirones al cavar varios jugadores en la misma zona. · Sin herramientas, pulsa 1 y mantén el clic para cavar a mano. · Cada corte avanza 20 cm. La piedra tarda más que la tierra. · El piso ya no parpadea al coincidir con el cimiento. · Al seleccionar una pieza se conserva su textura y sus grietas.",
+ "notas": "Menos retraso al cavar debajo de montones de tierra. · El pico y la pala completan el golpe al mantener el clic. · Nuevas brazadas y patadas al nadar y bucear. · Al aparecer buscas suelo firme, lejos de la tierra acumulada. · Si quedas enterrado en supervivencia, tienes un segundo para salir. · Después pierdes 20 de vida por segundo hasta quedar libre.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
