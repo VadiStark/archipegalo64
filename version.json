@@ -1,11 +1,11 @@
 {
- "version": "0.23.7",
+ "version": "0.23.8",
  "pck": "juego.pck",
- "tamano": 24525120,
- "sha256": "ceb4c9be178c4a830bbab4ac761084a3f36785e84b313b4f5d053cc071a75789",
+ "tamano": 24530720,
+ "sha256": "f829469956223225a2136ddaa2c129eaf1134e303eb7bc331df005f7045d4a4e",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Menos tirones al picar grandes montones de tierra. · La mira del pico hace menos cálculos entre golpes. · El suelo y la luz se actualizan solo donde hace falta. · Los derrumbes grandes requieren menos trabajo.",
+ "notas": "Menos trabajo al cavar en zonas con muchos hoyos. · Los golpes de varios jugadores comparten cálculos del terreno. · El polvo del pico se dibuja en grupos. · F3 marca el pico de tiempo de los últimos 15 segundos.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
