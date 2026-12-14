@@ -1,11 +1,11 @@
 {
- "version": "0.23.22",
+ "version": "0.23.23",
  "pck": "juego.pck",
- "tamano": 25140576,
- "sha256": "e05352aaeecca3d72c8b9f15857b6ae2beef1496b2b498dd8a5278dbdb966ecb",
+ "tamano": 25160000,
+ "sha256": "128173cbcc676e0c203e5c1ee6e48b333ad4f4aaba4900c72028324c8e2fca74",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Al caer, los zombis y los vampiros se deshacen en polvo. · Los monstruos bajan por los desniveles y evitan quedarse flotando.",
+ "notas": "La lava de cubeta fluye con orillas suaves y caídas continuas. · El océano tiene bancos de arena, canales y fosas de hasta 30 m. · Se protege el fondo junto a las construcciones y cortes previos. · Ahora las vacas aparecen en manadas sobre pasto iluminado.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
