@@ -1,11 +1,11 @@
 {
- "version": "0.23.24",
+ "version": "0.23.25",
  "pck": "juego.pck",
- "tamano": 25167136,
- "sha256": "18110f1e60b2ab2ff24fd10554e5a70c366d390cd4a04be2a7ff23f482200563",
+ "tamano": 24649424,
+ "sha256": "d4d12895deb1f689da02f0f68c5a311420a0e63d008c2b84f7b054cc3c06e854",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Los pisos y muros encajan parejos al cerrar las esquinas. · Al salir de la lava, ardes 4 segundos más. · El agua apaga las llamas al instante, con un siseo y vapor. · La madera de los árboles queda sobre el suelo incluso en pendientes. · Rotan las 14 canciones con 10 minutos de silencio entre ellas.",
+ "notas": "Dos marionetas nuevas. El Bufón de Cobre y la Náufraga. · Pueden aparecer de noche o en cuevas oscuras. · Si te acercas, se tensan sus hilos y se levantan. · Al derrotarlas se rompen los hilos y caen al suelo. · Retiramos la ciudad y sus 11 objetos. Se respalda tu mundo. · En nuevas partidas, la isla del este cambia según la semilla.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
