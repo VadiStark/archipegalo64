@@ -1,11 +1,11 @@
 {
- "version": "0.22.7",
+ "version": "0.22.8",
  "pck": "juego.pck",
- "tamano": 24474464,
- "sha256": "9b269f38f2b0bc3c6d4f3b91bb6932ef5ade4130485f0e85c19fc904ab68af50",
+ "tamano": 24447648,
+ "sha256": "fbece930a3331b395182dd5d2fb893fe5e47a11464ffda19fcff46cc40e53d7f",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Nueva barra de vida y casillas transparentes. · Fabrica cada pieza en la Mochila por 2 de metal. Da 25 de protección. · Con las cuatro piezas puedes llegar a 200 puntos. · Toca Tab o E para abrir la Mochila. Mantén Tab para ver jugadores. · Usa 1 a 6 para los objetos y 0 para la mano.",
+ "notas": "E abre la Mochila. Mantén Tab para ver a los jugadores. · La mano vuelve al 1 y los objetos ocupan las teclas 2 a 7. · Las ventanas muestran el marco y el vidrio antes de colocarlas. · Nueva letra en el juego y en el lanzador.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
@@ -21,9 +21,9 @@
   }
  },
  "lanzador": {
-  "version": 3,
+  "version": 4,
   "archivo": "lanzador.pck",
-  "tamano": 68928,
-  "sha256": "63a928f51a9a28a2dd6303f9909b89e0a29ec9c2ae73ecce1ad0374fbe88c6dc"
+  "tamano": 50288,
+  "sha256": "b3b5220dc0697550bda6d0486795cb9f61f2fd0d924b0a519d321b3a5312d953"
  }
 }
