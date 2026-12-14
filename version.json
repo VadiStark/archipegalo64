@@ -1,11 +1,11 @@
 {
- "version": "0.23.9",
+ "version": "0.23.11",
  "pck": "juego.pck",
- "tamano": 24542080,
- "sha256": "66a95d68185e89fd12689f06419fa317aa1b0b6df97c9dbdb864ea2d873c757d",
+ "tamano": 24545664,
+ "sha256": "827227e132e2d3e9afd4acc0bc7afa34b01f68a6626b8e1f95536848d8c85829",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Un velero animado te acompaña al entrar al mundo. · La pantalla indica cuándo conectas y cuándo se prepara la isla. · Las barras aparecen al entrar en la partida.",
+ "notas": "Al soltar el clic ya no se acumulan cortes de tierra. · Los derrumbes tienen un sonido distinto al de la pala. · En Ajustes elige distancia de visión Baja, Media o Alta. · La distancia se guarda por equipo y es independiente de F2.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
