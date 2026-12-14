@@ -1,11 +1,11 @@
 {
- "version": "0.23.13",
+ "version": "0.23.14",
  "pck": "juego.pck",
- "tamano": 24546320,
- "sha256": "f4fba2739196b583cc4601e4a551b4b550fc2308cf9ffb32ac53719bc8eee3ea",
+ "tamano": 24553232,
+ "sha256": "adca4e05ae96bd8abe665581c466977cb6199e3ab2bd779ae00d2d4a1545f9b5",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Los terrones salen al golpear, sin esperar a la red. · Los derrumbes ya no repiten el polvo de la excavación. · El servidor envía el corte antes de calcular los derrumbes. · Al reconectar, el terreno ya no tapa los huecos excavados.",
+ "notas": "Las paredes se unen al ras por ambos lados, incluso al girarlas. · La vista previa ya no invade la pared de al lado. · Las esquinas de los paneles se cierran en diagonal. · Al mirar hacia arriba desde un pozo se ve el agua que cae. · Toca E para la mochila o mantenla sobre un objeto para moverlo. · El clic usa y coloca objetos. Pulsa 1 para guardarlos.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
