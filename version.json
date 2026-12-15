@@ -1,11 +1,11 @@
 {
- "version": "0.23.27",
+ "version": "0.23.28",
  "pck": "juego.pck",
- "tamano": 24675824,
- "sha256": "a5f7423ecd44772ed76a963494d7832755f654636e8521744115c74006fe9466",
+ "tamano": 24713648,
+ "sha256": "239429c2a3cca2a075909370ce078fba2bb1580479bf3003496ba8c564fab9d4",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "El Bufón y la Náufraga aparecen en galerías oscuras. · Los pisos y techos se alinean con los muros de cada material. · La niebla se mantiene al acercar la cámara a la montaña. · Pisar un pico ya no te desplaza a otro lugar. · Los vampiros despiertan al verlos y atacan también en vuelo. · Algunas islas esconden lugares de antes de la catástrofe.",
+ "notas": "El Bufón y la Náufraga tienen pasos y ataques distintos. · Ocho lugares ocultos aparecen en cuevas, costas y otros biomas. · Sabana dorada, hojas de selva y galerías en tonos de pizarra. · Algunos reaccionan a la niebla, a tus pasos o a la hora.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
