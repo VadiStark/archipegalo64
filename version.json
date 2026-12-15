@@ -1,11 +1,11 @@
 {
- "version": "0.23.30",
+ "version": "0.23.31",
  "pck": "juego.pck",
- "tamano": 24745968,
- "sha256": "1c91cbb12c7c15becb5065ef86a620b47a5af20d39f508025f98e71a7efb396c",
+ "tamano": 24771048,
+ "sha256": "6b9c654524192199cf2b8cb6f26d495af44a29572390e0bd22d2dfc28d585dff",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "La lava cubre los cortes del terreno al verla de lado. · La lava se ajusta al seguir excavando bajo una colada.",
+ "notas": "Mar con rayos de sol, más vegetación y cardúmenes. · En supervivencia, golpea un pez con la mano y recoge el pescado. · Mejoras al caer al mar, cruzar la superficie y drenar túneles.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
