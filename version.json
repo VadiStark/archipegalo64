@@ -1,11 +1,11 @@
 {
- "version": "0.23.28",
+ "version": "0.23.29",
  "pck": "juego.pck",
- "tamano": 24713648,
- "sha256": "239429c2a3cca2a075909370ce078fba2bb1580479bf3003496ba8c564fab9d4",
+ "tamano": 24743136,
+ "sha256": "e6d746e3aff0499164b9d0aaa215e342d1fecbb9860c168b5513c4a75e03b799",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "El Bufón y la Náufraga tienen pasos y ataques distintos. · Ocho lugares ocultos aparecen en cuevas, costas y otros biomas. · Sabana dorada, hojas de selva y galerías en tonos de pizarra. · Algunos reaccionan a la niebla, a tus pasos o a la hora.",
+ "notas": "Palmas arqueadas, lianas y bruma verde en la selva. · Los paneles se unen por el borde que señalas con el cursor. · Más espacio para caminar por los túneles excavados. · Títeres con dos vidas. Sus hilos unen las piezas al caer. · La segunda derrota de los títeres termina en polvo. · Los hilos levantan a los títeres hasta tu plataforma. · Nado rápido con Espacio para respirar al salir a la superficie. · El aire se consume cuando la boca queda bajo el agua. · En creativo, el vuelo con Shift es tres veces más rápido. · El vampiro abre con una mordida y después da puñetazos.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
