@@ -1,11 +1,11 @@
 {
- "version": "0.23.29",
+ "version": "0.23.30",
  "pck": "juego.pck",
- "tamano": 24743136,
- "sha256": "e6d746e3aff0499164b9d0aaa215e342d1fecbb9860c168b5513c4a75e03b799",
+ "tamano": 24745968,
+ "sha256": "1c91cbb12c7c15becb5065ef86a620b47a5af20d39f508025f98e71a7efb396c",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Palmas arqueadas, lianas y bruma verde en la selva. · Los paneles se unen por el borde que señalas con el cursor. · Más espacio para caminar por los túneles excavados. · Títeres con dos vidas. Sus hilos unen las piezas al caer. · La segunda derrota de los títeres termina en polvo. · Los hilos levantan a los títeres hasta tu plataforma. · Nado rápido con Espacio para respirar al salir a la superficie. · El aire se consume cuando la boca queda bajo el agua. · En creativo, el vuelo con Shift es tres veces más rápido. · El vampiro abre con una mordida y después da puñetazos.",
+ "notas": "La lava cubre los cortes del terreno al verla de lado. · La lava se ajusta al seguir excavando bajo una colada.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
