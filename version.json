@@ -1,11 +1,11 @@
 {
- "version": "0.23.26",
+ "version": "0.23.27",
  "pck": "juego.pck",
- "tamano": 24659120,
- "sha256": "2aa9670659ff304ad5df34f94979cd7ff3fc45cb75098dc5768150c1c5b75477",
+ "tamano": 24675824,
+ "sha256": "a5f7423ecd44772ed76a963494d7832755f654636e8521744115c74006fe9466",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Algunas costas y laderas guardan rastros de otros tiempos. · La ubicación depende de la semilla del planeta.",
+ "notas": "El Bufón y la Náufraga aparecen en galerías oscuras. · Los pisos y techos se alinean con los muros de cada material. · La niebla se mantiene al acercar la cámara a la montaña. · Pisar un pico ya no te desplaza a otro lugar. · Los vampiros despiertan al verlos y atacan también en vuelo. · Algunas islas esconden lugares de antes de la catástrofe.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
