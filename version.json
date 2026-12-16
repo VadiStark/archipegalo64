@@ -1,11 +1,11 @@
 {
- "version": "0.23.31",
+ "version": "0.23.32",
  "pck": "juego.pck",
- "tamano": 24771048,
- "sha256": "6b9c654524192199cf2b8cb6f26d495af44a29572390e0bd22d2dfc28d585dff",
+ "tamano": 24812872,
+ "sha256": "e26d6103dd3f7e35bd3873c7cfde237d047dbe84fc288499a5a8e26fff747f8e",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Mar con rayos de sol, más vegetación y cardúmenes. · En supervivencia, golpea un pez con la mano y recoge el pescado. · Mejoras al caer al mar, cruzar la superficie y drenar túneles.",
+ "notas": "Explora fosas, arrecifes y barcos hundidos. · Busca entradas a galerías entre los corales rojos. · El cielo se ve más claro desde el fondo. · Mejoras en corrientes y recogida de pescado.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
