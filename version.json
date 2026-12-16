@@ -1,11 +1,11 @@
 {
- "version": "0.23.32",
+ "version": "0.23.33",
  "pck": "juego.pck",
- "tamano": 24812872,
- "sha256": "e26d6103dd3f7e35bd3873c7cfde237d047dbe84fc288499a5a8e26fff747f8e",
+ "tamano": 24829568,
+ "sha256": "5d34f5c22faaa67280fa0948d79c29468c3b6567d01870aa13e5a1ab55179f9d",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Explora fosas, arrecifes y barcos hundidos. · Busca entradas a galerías entre los corales rojos. · El cielo se ve más claro desde el fondo. · Mejoras en corrientes y recogida de pescado.",
+ "notas": "Caminar, correr y agacharte se sienten más naturales. · Shift deja de correr al soltarlo o cambiar de ventana. · Zombis, vampiros y marionetas te alcanzan si huyes en línea recta. · Menos tirones al volar bajo la lluvia y al cruzar la selva. · El tiempo y la marea han dejado huella en once lugares abandonados.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
