@@ -1,11 +1,11 @@
 {
- "version": "0.23.34",
+ "version": "0.23.35",
  "pck": "juego.pck",
- "tamano": 23811264,
- "sha256": "4eed75bf788646a9479398e3ab8f770bfe5b277ec27d82baa4fdcb235e27c5c7",
+ "tamano": 23904912,
+ "sha256": "c9c73a73d1b8db4244ae5fe349b2f448d350a8bd8622ce0c92c4f20856315be7",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Mundo nuevo en el servidor. Semilla 20261216. · Conservas tu mochila, tus perlas y tus aspectos. · Nuevos suelos, roca y arena en los nueve biomas. · Árboles con raíces y copas más naturales. Pinos de ramas finas. · La madera que recoges se ve igual en tu mochila. · Carreteras abandonadas en algunos bosques, praderas y taigas. · Niebla azul al anochecer y nieve más suave.",
+ "notas": "La arena se mezcla con el pasto a lo largo de la orilla. · Palmeras con hojas arqueadas y troncos anillados. · Los árboles tienen vetas y cortezas propias de cada especie. · La piedra conserva su textura al cavar más profundo. · La luz verde de las cuevas se concentra cerca de los brotes. · Corregimos atascos al rozar paredes y subir escalones bajos. · Si Shift te frena ante un desnivel, verás un aviso para bajar. · Se conserva el mundo actual con sus construcciones y mochilas.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
