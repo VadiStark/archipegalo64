@@ -1,11 +1,11 @@
 {
- "version": "0.23.35",
+ "version": "0.23.36",
  "pck": "juego.pck",
- "tamano": 23904912,
- "sha256": "c9c73a73d1b8db4244ae5fe349b2f448d350a8bd8622ce0c92c4f20856315be7",
+ "tamano": 23919536,
+ "sha256": "bfd0541e72666a75a6bb0e7bb814f3ed065a459ed35530e63fb9aee0419cce03",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "La arena se mezcla con el pasto a lo largo de la orilla. · Palmeras con hojas arqueadas y troncos anillados. · Los árboles tienen vetas y cortezas propias de cada especie. · La piedra conserva su textura al cavar más profundo. · La luz verde de las cuevas se concentra cerca de los brotes. · Corregimos atascos al rozar paredes y subir escalones bajos. · Si Shift te frena ante un desnivel, verás un aviso para bajar. · Se conserva el mundo actual con sus construcciones y mochilas.",
+ "notas": "Agua y lava siguen las pendientes y bajan por las galerías. · Las cubetas recogen fuentes y el caudal se retira al quitarlas. · La lava quema en supervivencia y se hace piedra al tocar el agua. · Ctrl protege al agacharte en un borde. Shift permite correr y caer. · Las marionetas pueden bajar con sus hilos por los pozos. · El terreno sin apoyo cae y desaparece sin rellenar el suelo. · Mejoramos el musgo, los pastos, las bayas y las juntas del terreno. · La antorcha se prepara durante la carga para reducir tirones. · Se conserva el mapa actual con sus construcciones y mochilas.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
