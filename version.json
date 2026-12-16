@@ -1,11 +1,11 @@
 {
- "version": "0.23.33",
+ "version": "0.23.34",
  "pck": "juego.pck",
- "tamano": 24829568,
- "sha256": "5d34f5c22faaa67280fa0948d79c29468c3b6567d01870aa13e5a1ab55179f9d",
+ "tamano": 23811264,
+ "sha256": "4eed75bf788646a9479398e3ab8f770bfe5b277ec27d82baa4fdcb235e27c5c7",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Caminar, correr y agacharte se sienten más naturales. · Shift deja de correr al soltarlo o cambiar de ventana. · Zombis, vampiros y marionetas te alcanzan si huyes en línea recta. · Menos tirones al volar bajo la lluvia y al cruzar la selva. · El tiempo y la marea han dejado huella en once lugares abandonados.",
+ "notas": "Mundo nuevo en el servidor. Semilla 20261216. · Conservas tu mochila, tus perlas y tus aspectos. · Nuevos suelos, roca y arena en los nueve biomas. · Árboles con raíces y copas más naturales. Pinos de ramas finas. · La madera que recoges se ve igual en tu mochila. · Carreteras abandonadas en algunos bosques, praderas y taigas. · Niebla azul al anochecer y nieve más suave.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
