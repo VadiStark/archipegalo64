@@ -1,11 +1,11 @@
 {
- "version": "0.23.48",
+ "version": "0.23.49",
  "pck": "juego.pck",
- "tamano": 24066724,
- "sha256": "f4d648a474a9970853d39854343a6d6900db05cdf4303368906ef51a3fb51495",
+ "tamano": 24072000,
+ "sha256": "11c747c27ea1deb6c40ee263ad05200fec8dc6b65962126c1e11f185adff1b57",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "El rape despierta al verte, arranca coral y rompe partes del barco o de la capilla. · Foco circular y menos ronquidos.",
+ "notas": "Rook da pasos más naturales, flexiona rodillas y codos al correr, aterriza con suavidad y se apoya en el bote. Mejoramos el nado y el uso de herramientas.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
