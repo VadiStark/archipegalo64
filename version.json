@@ -1,11 +1,11 @@
 {
- "version": "0.23.55",
+ "version": "0.23.56",
  "pck": "juego.pck",
- "tamano": 24151984,
- "sha256": "aae6460f25677a7fb0384092cb7d2aa6296503bba149ca0b41cfae715ffc13f9",
+ "tamano": 24250192,
+ "sha256": "94cb058983191359e499aa16ef8b2c8b3d36020840e1a38b85927c87624acce4",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "El rape persigue con más furia y se sacude al chocar con el fondo. Sin peces pegados a su luz. Caída de agua en pozos marinos y creativo exclusivo para los dos perfiles vinculados.",
+ "notas": "Con R, apunta al hueco de un techo para rellenarlo a medida.\nAhora puedes cerrar esquinas y huecos irregulares sin encimar tablas.\nMejoramos la fluidez al pegar y retirar stickers.\nEn E, abre Stickers y ordena tus 24 pilas de hasta 64.\nCada sticker se gasta al pegarlo. Con F puedes recuperarlo.\nFabrica a mano la mesa de stickers con 4 maderas y 1 piedra.\nPulsa F en tu mesa para crear dibujos o reciclar sus colores.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
