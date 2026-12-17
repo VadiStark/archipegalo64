@@ -1,11 +1,11 @@
 {
- "version": "0.23.46",
+ "version": "0.23.47",
  "pck": "juego.pck",
- "tamano": 24073248,
- "sha256": "cc78077dba9ec3a695ffb8efab1b7b352a83d837b0a27793f89a4e4acefb31cf",
+ "tamano": 24073536,
+ "sha256": "e713c3b7d1e15525a5a794508cc88bd03f051da64f17d5b4b4b5e97c09dc048e",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Rook Inicio estrena camiseta malva y shorts de mezclilla. · Suavizamos sus mejillas y la línea de la mandíbula. · Rook Rescate y Rook Brasa llegan a la tienda por 800 perlas cada uno.",
+ "notas": "Corregimos huecos en las laderas al cargar terreno excavado.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
