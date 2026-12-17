@@ -1,11 +1,11 @@
 {
- "version": "0.23.38",
+ "version": "0.23.39",
  "pck": "juego.pck",
- "tamano": 23954032,
- "sha256": "180efc4254919d55f9cecc5939623be53779bd40edadb5bd367586c02d291bd5",
+ "tamano": 23974672,
+ "sha256": "f5d6680307e51811d33e5330e725f4a037e186c9785e8c8690ddc3b1aa125854",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Las tormentas traen trombas y remolinos. Bucea para escapar. · Busca una luz bajo los arcos de las fosas y huellas del pasado en la arena. · Los peces ya no te empujan.",
+ "notas": "Un rape gigante acecha en las fosas. · Explora iglesias y naufragios junto a sus refugios. · Sigue las burbujas para recuperar aire al descender.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
