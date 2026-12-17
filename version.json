@@ -1,11 +1,11 @@
 {
- "version": "0.23.43",
+ "version": "0.23.44",
  "pck": "juego.pck",
- "tamano": 23954576,
- "sha256": "74917d8dba4b1446d4d15b1fc768db6b518975d07d9a61eebcfe65dc70070a5f",
+ "tamano": 23971744,
+ "sha256": "280cd9dbe491ee974696eb26d05722517e6cb7c04b2cc6df8b110ed4ed8a3ab2",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Rook estrena impermeable amarillo y botas de explorador. · Su nueva silueta se distingue mejor a distancia. · Ajustamos su postura al agacharse y al usar herramientas.",
+ "notas": "El rape te sigue y se oye desde lejos. · Rook nada con más soltura. · Corrientes en las minas y ocho recuerdos. · F6 activa la guía de pruebas.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
