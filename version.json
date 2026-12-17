@@ -1,11 +1,11 @@
 {
- "version": "0.23.56",
+ "version": "0.23.57",
  "pck": "juego.pck",
- "tamano": 24250192,
- "sha256": "94cb058983191359e499aa16ef8b2c8b3d36020840e1a38b85927c87624acce4",
+ "tamano": 24250096,
+ "sha256": "eea6ae20b164f4b7e08490faa9d9a3887a45c05cd3f33e277e6e9ab7bfce4c14",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Con R, apunta al hueco de un techo para rellenarlo a medida.\nAhora puedes cerrar esquinas y huecos irregulares sin encimar tablas.\nMejoramos la fluidez al pegar y retirar stickers.\nEn E, abre Stickers y ordena tus 24 pilas de hasta 64.\nCada sticker se gasta al pegarlo. Con F puedes recuperarlo.\nFabrica a mano la mesa de stickers con 4 maderas y 1 piedra.\nPulsa F en tu mesa para crear dibujos o reciclar sus colores.",
+ "notas": "Ahora puedes editar tu nombre al iniciar. Haz clic en el campo para detener el regreso automático después de actualizar. Confirma con JUGAR o Enter.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
