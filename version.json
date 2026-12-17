@@ -1,11 +1,11 @@
 {
- "version": "0.23.52",
+ "version": "0.23.53",
  "pck": "juego.pck",
- "tamano": 24101360,
- "sha256": "019a9beef39721f4549b07b8a22ef1899a5352e9650926c930521b80e89acbeb",
+ "tamano": 24084372,
+ "sha256": "7bb7dd9614d6b1ae6385bfd6d6b1d0664c4f041c22358f82666c2304cbcc400d",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Vesper estrena traje y animaciones. Si ya lo tienes, lo encontrarás en tu casillero sin volver a comprarlo. El piloto ahora acompaña la inclinación del bote.",
+ "notas": "Acceso a creativo desde el inventario y teletransporte privado entre compañeros autorizados.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
