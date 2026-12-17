@@ -1,11 +1,11 @@
 {
- "version": "0.23.36",
+ "version": "0.23.37",
  "pck": "juego.pck",
- "tamano": 23919536,
- "sha256": "bfd0541e72666a75a6bb0e7bb814f3ed065a459ed35530e63fb9aee0419cce03",
+ "tamano": 23935536,
+ "sha256": "e1bad35aa5f6a99abf65f07b60fb4e247a9ab359c17c2b67c8ab4133e45078a9",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Agua y lava siguen las pendientes y bajan por las galerías. · Las cubetas recogen fuentes y el caudal se retira al quitarlas. · La lava quema en supervivencia y se hace piedra al tocar el agua. · Ctrl protege al agacharte en un borde. Shift permite correr y caer. · Las marionetas pueden bajar con sus hilos por los pozos. · El terreno sin apoyo cae y desaparece sin rellenar el suelo. · Mejoramos el musgo, los pastos, las bayas y las juntas del terreno. · La antorcha se prepara durante la carga para reducir tirones. · Se conserva el mapa actual con sus construcciones y mochilas.",
+ "notas": "Las rocas y los corales firmes detienen al nadador. · La luna deja un reflejo plateado en el mar. · Explora grandes arcos de basalto, fosas y nuevas entradas a minas submarinas. · Busca peces grandes entre los bancos de arrecife.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
