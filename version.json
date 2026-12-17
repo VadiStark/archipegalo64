@@ -1,11 +1,11 @@
 {
- "version": "0.23.47",
+ "version": "0.23.48",
  "pck": "juego.pck",
- "tamano": 24073536,
- "sha256": "e713c3b7d1e15525a5a794508cc88bd03f051da64f17d5b4b4b5e97c09dc048e",
+ "tamano": 24066724,
+ "sha256": "f4d648a474a9970853d39854343a6d6900db05cdf4303368906ef51a3fb51495",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Corregimos huecos en las laderas al cargar terreno excavado.",
+ "notas": "El rape despierta al verte, arranca coral y rompe partes del barco o de la capilla. · Foco circular y menos ronquidos.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
