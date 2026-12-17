@@ -1,11 +1,11 @@
 {
- "version": "0.23.40",
+ "version": "0.23.41",
  "pck": "juego.pck",
- "tamano": 23990144,
- "sha256": "471538eb3e1d6925eb337d11a3fbfbe66d0fe2a6799980f787191a557400360b",
+ "tamano": 24003248,
+ "sha256": "d0b02d3dd79a8f67780d66f9fac1f124ea5c6805aa2742b702600758df0203b4",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Los paneles se colocan donde apunta el cursor. · Con un panel en mano, pulsa B para trazar un octágono. · Pulsa B otra vez para hacer un cuadrado. R vuelve al panel. · Aparecen menos zombis. Te alcanzan si caminas, pero puedes correr. · El agua y la lava detectan mejor el contacto en las orillas. · Menos tirones al volar bajo la lluvia y al encender la antorcha. · Mejoras al salir varios jugadores al mismo tiempo. · Se conserva el mapa y tus construcciones.",
+ "notas": "El rape abisal abre las fauces y ruge antes de embestir. · Esquiva de lado y contraataca cuando retroceda. · Se necesitan seis golpes para capturarlo.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
