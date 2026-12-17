@@ -1,11 +1,11 @@
 {
- "version": "0.23.54",
+ "version": "0.23.55",
  "pck": "juego.pck",
- "tamano": 24184720,
- "sha256": "5ee07c34709a89080641977ba1cad05b2c3d655c5aa4faf1c623535be350e448",
+ "tamano": 24151984,
+ "sha256": "aae6460f25677a7fb0384092cb7d2aa6296503bba149ca0b41cfae715ffc13f9",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Abre la mochila con E y descubre la pestaña Stickers.\nRecoge corales, estrellas de mar, algas y plantas con la mano.\nDecora tus paneles con stickers y cuatro grafitis.\nGuarda hasta 64 por diseño, incluidos los que ya pegaste.\nGira con R, ajusta con la rueda y despega con F y la mano libre.",
+ "notas": "El rape persigue con más furia y se sacude al chocar con el fondo. Sin peces pegados a su luz. Caída de agua en pozos marinos y creativo exclusivo para los dos perfiles vinculados.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
