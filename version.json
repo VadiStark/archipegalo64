@@ -1,11 +1,11 @@
 {
- "version": "0.23.45",
+ "version": "0.23.46",
  "pck": "juego.pck",
- "tamano": 23973664,
- "sha256": "edce8d5583b068b221e55bc83af8a92bc6014289579b54dcd97889629774c496",
+ "tamano": 24073248,
+ "sha256": "cc78077dba9ec3a695ffb8efab1b7b352a83d837b0a27793f89a4e4acefb31cf",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Trombas más grandes con ráfagas. · El rape ilumina su gruta, ruge y embiste. · Corrientes en las minas submarinas.",
+ "notas": "Rook Inicio estrena camiseta malva y shorts de mezclilla. · Suavizamos sus mejillas y la línea de la mandíbula. · Rook Rescate y Rook Brasa llegan a la tienda por 800 perlas cada uno.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
