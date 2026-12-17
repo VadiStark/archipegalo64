@@ -1,11 +1,11 @@
 {
- "version": "0.23.42",
+ "version": "0.23.43",
  "pck": "juego.pck",
- "tamano": 24025584,
- "sha256": "7f2fe51d7c5481de15057b903d50b8168b8a0b31d4b10a4007b2db3b16b25c03",
+ "tamano": 23954576,
+ "sha256": "74917d8dba4b1446d4d15b1fc768db6b518975d07d9a61eebcfe65dc70070a5f",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "El rape atrae peces con su luz y arranca tablas del Aurora. · Si te succiona, haz cuatro clics para soltarte. · Excava los recuerdos de Emily y Leo y guárdalos con G.",
+ "notas": "Rook estrena impermeable amarillo y botas de explorador. · Su nueva silueta se distingue mejor a distancia. · Ajustamos su postura al agacharse y al usar herramientas.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
