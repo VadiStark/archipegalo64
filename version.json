@@ -1,11 +1,11 @@
 {
- "version": "0.23.50",
+ "version": "0.23.51",
  "pck": "juego.pck",
- "tamano": 24102976,
- "sha256": "28f10e406a168a67458b8dc114ea62c0c63d2890d735e2f5175b35f4e5cd8a57",
+ "tamano": 24094772,
+ "sha256": "9ed1234a6d84e8d0900533afeb38b342d18b1a4aa447f0d303419d9ccbd5ccad",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Los paneles se unen por las esquinas y conservan el giro. Con B puedes construir un hexágono. Pon el panel horizontal con R y apunta a una esquina superior para cubrir hexágonos y octágonos de un clic.",
+ "notas": "Agua visible en las entradas de las cuevas. Más eco en la guarida y un rape que persigue y destroza arrecifes y ruinas a su paso.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
