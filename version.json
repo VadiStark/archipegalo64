@@ -1,11 +1,11 @@
 {
- "version": "0.23.41",
+ "version": "0.23.42",
  "pck": "juego.pck",
- "tamano": 24003248,
- "sha256": "d0b02d3dd79a8f67780d66f9fac1f124ea5c6805aa2742b702600758df0203b4",
+ "tamano": 24025584,
+ "sha256": "7f2fe51d7c5481de15057b903d50b8168b8a0b31d4b10a4007b2db3b16b25c03",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "El rape abisal abre las fauces y ruge antes de embestir. · Esquiva de lado y contraataca cuando retroceda. · Se necesitan seis golpes para capturarlo.",
+ "notas": "El rape atrae peces con su luz y arranca tablas del Aurora. · Si te succiona, haz cuatro clics para soltarte. · Excava los recuerdos de Emily y Leo y guárdalos con G.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
