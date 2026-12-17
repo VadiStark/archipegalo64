@@ -1,11 +1,11 @@
 {
- "version": "0.23.44",
+ "version": "0.23.45",
  "pck": "juego.pck",
- "tamano": 23971744,
- "sha256": "280cd9dbe491ee974696eb26d05722517e6cb7c04b2cc6df8b110ed4ed8a3ab2",
+ "tamano": 23973664,
+ "sha256": "edce8d5583b068b221e55bc83af8a92bc6014289579b54dcd97889629774c496",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "El rape te sigue y se oye desde lejos. · Rook nada con más soltura. · Corrientes en las minas y ocho recuerdos. · F6 activa la guía de pruebas.",
+ "notas": "Trombas más grandes con ráfagas. · El rape ilumina su gruta, ruge y embiste. · Corrientes en las minas submarinas.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
