@@ -1,11 +1,11 @@
 {
- "version": "0.23.49",
+ "version": "0.23.50",
  "pck": "juego.pck",
- "tamano": 24072000,
- "sha256": "11c747c27ea1deb6c40ee263ad05200fec8dc6b65962126c1e11f185adff1b57",
+ "tamano": 24102976,
+ "sha256": "28f10e406a168a67458b8dc114ea62c0c63d2890d735e2f5175b35f4e5cd8a57",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Rook da pasos más naturales, flexiona rodillas y codos al correr, aterriza con suavidad y se apoya en el bote. Mejoramos el nado y el uso de herramientas.",
+ "notas": "Los paneles se unen por las esquinas y conservan el giro. Con B puedes construir un hexágono. Pon el panel horizontal con R y apunta a una esquina superior para cubrir hexágonos y octágonos de un clic.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
