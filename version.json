@@ -1,11 +1,11 @@
 {
- "version": "0.23.57",
+ "version": "0.23.58",
  "pck": "juego.pck",
- "tamano": 24250096,
- "sha256": "eea6ae20b164f4b7e08490faa9d9a3887a45c05cd3f33e277e6e9ab7bfce4c14",
+ "tamano": 24271344,
+ "sha256": "59fbf7e7d94981966b9d4f822802e4e26e60d12bf73580043926aa86d2430b89",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Ahora puedes editar tu nombre al iniciar. Haz clic en el campo para detener el regreso automático después de actualizar. Confirma con JUGAR o Enter.",
+ "notas": "Encuentra cinco nuevas vetas en las cuevas.\nMina antracita para obtener carbón y cobre nativo para cobre.\nLa hematita da hierro y la cromita brillante da cromo.\nBusca las agujas de rutilo dorado para conseguir titanio.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
