@@ -1,11 +1,11 @@
 {
- "version": "0.23.60",
+ "version": "0.23.61",
  "pck": "juego.pck",
- "tamano": 24336800,
- "sha256": "47a5490d339ceff97ffc8417ca8de2612c7ebdd7ae64658c1e567dba256d6072",
+ "tamano": 24367616,
+ "sha256": "9a49639ba6498ed047d809568f23a17d2dd03d7d40efaa530afce5418f9c9c9b",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Abre la Forja de la mesa para ver las herramientas en 3D.\nElige un sticker y pulsa donde quieras pegarlo en la pieza.\nGira la herramienta para decorar el otro lado.\nNuevos picos, palas, hachas y espadas de madera y piedra.\nConsulta la vida, el daño y la eficacia frente a la mano.\nAl romperse la herramienta recuperas sus stickers.\nConserva la selección de creativo al pasar a supervivencia.\nPulsa Q para soltar una unidad o Ctrl + Q para soltar la pila.",
+ "notas": "La Forja muestra tus herramientas, stickers y adornos juntos.\nElige una pieza y coloca hasta seis diseños donde hagas clic.\nUsa la rueda para acercarte y el clic derecho para recuperarlos.\nLas 24 herramientas tienen nuevos modelos e iconos en 3D.\nRecoge adornos del mundo y combínalos con dibujos planos.\nLas vetas están más separadas y cada pico tiene su ritmo.\nLas caídas altas hacen daño y el personaje flexiona las piernas.\nApunta al hueco entre dos paredes para unir sus extremos.\nBusca la puerta y los demás objetos en el catálogo creativo.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
