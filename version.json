@@ -1,11 +1,11 @@
 {
- "version": "0.23.67",
+ "version": "0.23.68",
  "pck": "juego.pck",
- "tamano": 26643528,
- "sha256": "7a637380780270438283a978584c633be52af95d460f3887e77edc34488a15f1",
+ "tamano": 26652712,
+ "sha256": "378808515810d2eca3057b7ef4848394b82a58d96e372cecf5e1ef5207cf7dfc",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Tres Campanas · K abre la bitácora, Mayús + K pasa de página y L investiga. Busca cartas en seis aldeas, ruinas y naufragios. Hay una campanilla original por mundo. · N localiza la estación costera o recarga. Usa J y Mayús + N para fabricar. A bordo, N cambia el tanque y Mayús + N usa el ancla. · Nuevo nado, tiburones, ballenas, morenas, rayas, pulpos y fumarolas. · El rape puede arrancar tablas, atrapar y morder. El casco y el cofre se conservan. Las rocas de arrecife dan materiales.",
+ "notas": "El rape responde a los golpes de herramientas y suelta materiales al caer. Hay más naufragios sin guardián. Las fumarolas dan piedra y cobre, y se pueden desmontar los suelos de las iglesias hundidas. Los remolinos activos arrastran a quienes tocan el agua y a los botes sin anclar. Abre la bitácora con K y cambia de página con Mayús + K.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
