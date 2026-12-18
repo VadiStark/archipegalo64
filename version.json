@@ -1,11 +1,11 @@
 {
- "version": "0.23.59",
+ "version": "0.23.60",
  "pck": "juego.pck",
- "tamano": 24327232,
- "sha256": "aba3515a6aecd048390f7382ea8f965e910b0c07518f2ad870054b30dc9d6445",
+ "tamano": 24336800,
+ "sha256": "47a5490d339ceff97ffc8417ca8de2612c7ebdd7ae64658c1e567dba256d6072",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Pulsa F en la mesa de trabajo y abre Forja.\nFabrica picos, palas, hachas y espadas con madera y carbón.\nElige cobre, hierro, cromo o titanio para cada herramienta.\nPon stickers planos o en relieve en la cabeza, la unión y el pomo.\nGira tu herramienta o pulsa Detalle para verla de cerca.\nRetira los stickers para recuperarlos en tu mochila.",
+ "notas": "Abre la Forja de la mesa para ver las herramientas en 3D.\nElige un sticker y pulsa donde quieras pegarlo en la pieza.\nGira la herramienta para decorar el otro lado.\nNuevos picos, palas, hachas y espadas de madera y piedra.\nConsulta la vida, el daño y la eficacia frente a la mano.\nAl romperse la herramienta recuperas sus stickers.\nConserva la selección de creativo al pasar a supervivencia.\nPulsa Q para soltar una unidad o Ctrl + Q para soltar la pila.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
