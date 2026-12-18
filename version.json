@@ -1,11 +1,11 @@
 {
- "version": "0.23.58",
+ "version": "0.23.59",
  "pck": "juego.pck",
- "tamano": 24271344,
- "sha256": "59fbf7e7d94981966b9d4f822802e4e26e60d12bf73580043926aa86d2430b89",
+ "tamano": 24327232,
+ "sha256": "aba3515a6aecd048390f7382ea8f965e910b0c07518f2ad870054b30dc9d6445",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Encuentra cinco nuevas vetas en las cuevas.\nMina antracita para obtener carbón y cobre nativo para cobre.\nLa hematita da hierro y la cromita brillante da cromo.\nBusca las agujas de rutilo dorado para conseguir titanio.",
+ "notas": "Pulsa F en la mesa de trabajo y abre Forja.\nFabrica picos, palas, hachas y espadas con madera y carbón.\nElige cobre, hierro, cromo o titanio para cada herramienta.\nPon stickers planos o en relieve en la cabeza, la unión y el pomo.\nGira tu herramienta o pulsa Detalle para verla de cerca.\nRetira los stickers para recuperarlos en tu mochila.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
