@@ -1,11 +1,11 @@
 {
- "version": "0.23.63",
+ "version": "0.23.64",
  "pck": "juego.pck",
- "tamano": 24367864,
- "sha256": "78547289d055906d3a3f3e07be4438252969046e21aca46d00203fe556ff80f7",
+ "tamano": 24458320,
+ "sha256": "3d730eb6a0f246eb870d98fa183daef58a2f54fdc1443c080a3afe567a22d1d9",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Al nadar, el personaje mantiene los brazos al frente y avanza con patadas alternadas y los pies en punta.\nCon Shift aumenta el ritmo de las patadas. Al detenerte, vuelves a flotar suavemente.\nAjustamos la altura al flotar para que los personajes más bajos mantengan la boca fuera del agua.",
+ "notas": "Las herramientas de madera y piedra están junto a las de metal. · Mantén Shift sobre una herramienta para ver sus estadísticas. · Fabrica antorchas con madera y carbón. · Usa dos maderas del mismo tipo para crear un panel con su veta. · La puerta conserva su diseño. Al quitarla recuperas el ventanal. · Pisos y techos se ajustan a los bordes de las paredes. · Con la mano vacía apunta a una esquina y pulsa V para recortarla. · E usa lo que miras o abre la mochila si no hay nada delante. · Los cofres miran hacia ti y la tapa se abre con sonido. · El inventario muestra los objetos en 3D.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
