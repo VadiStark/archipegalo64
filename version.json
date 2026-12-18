@@ -1,11 +1,11 @@
 {
- "version": "0.23.64",
+ "version": "0.23.65",
  "pck": "juego.pck",
- "tamano": 24458320,
- "sha256": "3d730eb6a0f246eb870d98fa183daef58a2f54fdc1443c080a3afe567a22d1d9",
+ "tamano": 24422300,
+ "sha256": "90338a2fa1838f789546b3fe21073dd1c2ff4facb3eb3ba32472617a4c538e32",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Las herramientas de madera y piedra están junto a las de metal. · Mantén Shift sobre una herramienta para ver sus estadísticas. · Fabrica antorchas con madera y carbón. · Usa dos maderas del mismo tipo para crear un panel con su veta. · La puerta conserva su diseño. Al quitarla recuperas el ventanal. · Pisos y techos se ajustan a los bordes de las paredes. · Con la mano vacía apunta a una esquina y pulsa V para recortarla. · E usa lo que miras o abre la mochila si no hay nada delante. · Los cofres miran hacia ti y la tapa se abre con sonido. · El inventario muestra los objetos en 3D.",
+ "notas": "El rape abisal estrena una corona de espinas y luz azul. · Al subir con Espacio, el personaje mira hacia arriba y patea sin mover la cámara. · Encuentra naufragios también lejos del rape. El monstruo ya no destruye los cascos. · Abre sus cofres con E. El botín es compartido y se conserva al guardar. · Los pisos, muros y puertas cerradas pueden bloquear las corrientes.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
