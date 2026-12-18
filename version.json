@@ -1,11 +1,11 @@
 {
- "version": "0.23.66",
+ "version": "0.23.67",
  "pck": "juego.pck",
- "tamano": 26601856,
- "sha256": "5a670510b2e55e6dd14e901460deec7517bd7a2173cd9f343da8aab642513894",
+ "tamano": 26643528,
+ "sha256": "7a637380780270438283a978584c633be52af95d460f3887e77edc34488a15f1",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "La mochila estrena vista 3D, filtros y controles de cámara. · Elige entre un fondo nocturno y un paisaje de islas. · La ladera conserva el suelo mientras se cargan las cuevas. · Menos tirones al explorar y pasar de una zona a otra.",
+ "notas": "Tres Campanas · K abre la bitácora, Mayús + K pasa de página y L investiga. Busca cartas en seis aldeas, ruinas y naufragios. Hay una campanilla original por mundo. · N localiza la estación costera o recarga. Usa J y Mayús + N para fabricar. A bordo, N cambia el tanque y Mayús + N usa el ancla. · Nuevo nado, tiburones, ballenas, morenas, rayas, pulpos y fumarolas. · El rape puede arrancar tablas, atrapar y morder. El casco y el cofre se conservan. Las rocas de arrecife dan materiales.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
