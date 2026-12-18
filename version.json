@@ -1,11 +1,11 @@
 {
- "version": "0.23.61",
+ "version": "0.23.62",
  "pck": "juego.pck",
- "tamano": 24367616,
- "sha256": "9a49639ba6498ed047d809568f23a17d2dd03d7d40efaa530afce5418f9c9c9b",
+ "tamano": 24369656,
+ "sha256": "ca9769bcc63be8fc1df5a35b9979fd23f540fb8ce33ac06fa86cc5419cc29ee8",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "La Forja muestra tus herramientas, stickers y adornos juntos.\nElige una pieza y coloca hasta seis diseños donde hagas clic.\nUsa la rueda para acercarte y el clic derecho para recuperarlos.\nLas 24 herramientas tienen nuevos modelos e iconos en 3D.\nRecoge adornos del mundo y combínalos con dibujos planos.\nLas vetas están más separadas y cada pico tiene su ritmo.\nLas caídas altas hacen daño y el personaje flexiona las piernas.\nApunta al hueco entre dos paredes para unir sus extremos.\nBusca la puerta y los demás objetos en el catálogo creativo.",
+ "notas": "El personaje alterna las brazadas de crol al avanzar en el agua.\nRook y Vesper doblan los codos al recoger los brazos.\nNada sin Shift, acelera con Shift y vuelve a flotar al detenerte.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
