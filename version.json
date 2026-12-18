@@ -1,11 +1,11 @@
 {
- "version": "0.23.68",
+ "version": "0.23.69",
  "pck": "juego.pck",
- "tamano": 26652712,
- "sha256": "378808515810d2eca3057b7ef4848394b82a58d96e372cecf5e1ef5207cf7dfc",
+ "tamano": 26666328,
+ "sha256": "0f02a0f2f1c77fabdfeee3d532da280722c1b6c00c7df863e0c3e782c89c1f48",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "El rape responde a los golpes de herramientas y suelta materiales al caer. Hay más naufragios sin guardián. Las fumarolas dan piedra y cobre, y se pueden desmontar los suelos de las iglesias hundidas. Los remolinos activos arrastran a quienes tocan el agua y a los botes sin anclar. Abre la bitácora con K y cambia de página con Mayús + K.",
+ "notas": "Los seis sellos · Las iglesias sumergidas llevan emblemas distintos. Pulsa L junto al destello para leer una pista y Mayús + L para seguir la ruta. En la aldea, examina el libro. Regresa a la iglesia, pica la losa iluminada y pulsa L junto al hueco. K abre la bitácora. Al reunir las seis improntas, vuelve a casa en Tres Campanas.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
