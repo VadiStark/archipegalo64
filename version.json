@@ -1,11 +1,11 @@
 {
- "version": "0.23.62",
+ "version": "0.23.63",
  "pck": "juego.pck",
- "tamano": 24369656,
- "sha256": "ca9769bcc63be8fc1df5a35b9979fd23f540fb8ce33ac06fa86cc5419cc29ee8",
+ "tamano": 24367864,
+ "sha256": "78547289d055906d3a3f3e07be4438252969046e21aca46d00203fe556ff80f7",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "El personaje alterna las brazadas de crol al avanzar en el agua.\nRook y Vesper doblan los codos al recoger los brazos.\nNada sin Shift, acelera con Shift y vuelve a flotar al detenerte.",
+ "notas": "Al nadar, el personaje mantiene los brazos al frente y avanza con patadas alternadas y los pies en punta.\nCon Shift aumenta el ritmo de las patadas. Al detenerte, vuelves a flotar suavemente.\nAjustamos la altura al flotar para que los personajes más bajos mantengan la boca fuera del agua.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
