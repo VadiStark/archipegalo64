@@ -1,11 +1,11 @@
 {
- "version": "0.23.77",
+ "version": "0.23.78",
  "pck": "juego.pck",
- "tamano": 25130032,
- "sha256": "ef8727dc903d063334532351f3b2a682456736c72f8f14d1c32383396bb89aee",
+ "tamano": 25149200,
+ "sha256": "5ce6da1e94292bb48c6c6e35c82b59fbbf2a6632f40514ee23467d1f0fc1d808",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Mesa de creación con pruebas gratuitas, pausa y reinicio · Arrastra cables gratis entre compuertas, chips y uniones · Nuevos sensores, memoria, contadores y pulsos · Conecta cada tecla del asiento a la acción que elijas · Motores regulables, resortes y centro de masa · Duplica en espejo y cambia el tamaño o la pintura del grupo · Fabrica caucho con carbón y madera. La rueda añade metal · Esquinas al soltar y mejoras en la mochila y los cofres",
+ "notas": "Puertos vivos · Entra en los barrios nuevos, habla con los vecinos y visita los corrales. En Caleta sube al faro y copia el circuito de la linterna. Busca los libros junto a los galeones, aldeas y templos hundidos. Pulsa E junto al destello y prueba el mecanismo para recuperar el carro o la baliza. Puedes editar los tres planos en la mesa de creación de la 0.23.77.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
