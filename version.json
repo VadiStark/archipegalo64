@@ -1,11 +1,11 @@
 {
- "version": "0.23.70",
+ "version": "0.23.71",
  "pck": "juego.pck",
- "tamano": 24213488,
- "sha256": "45293e2ebd7d99232be5adf32999b79431fa70734d6a91342ab843d42a28f194",
+ "tamano": 24267760,
+ "sha256": "02328f88c2e1897ff76f54f8b9d02098ca8a3374a934dbab909adb025ddb132f",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Pulsa V para editar el contorno de tus paneles · Mantén el botón derecho para girar la cámara mientras editas · Conecta paredes por debajo y ajusta pisos y techos en diagonal · Pulsa E para interactuar o mantenla para mover objetos · En supervivencia, arrastra los objetos para organizar tu mochila · En creativo, busca por categorías en la mochila compacta · Los materiales se mueven al caer y juntarse · Las excavaciones vuelven a verse al cargar el terreno · F2 aligera la vegetación y las sombras sin reducir el retrato · Pulsa K para consultar la bitácora de los seis sellos",
+ "notas": "En creativo, pulsa U para construir pieza por pieza · Une las piezas con pernos, motores, pistones o pegamento · Conecta sensores y compuertas en tus propios circuitos · Pulsa Y para pausar o probar tu creación y F para guardarla · Encuentra piezas de la antigua ciudad al excavar en cuevas · Rook Inicio estrena su aspecto de surfista · Tu personaje se ve más nítido en la mochila, también con F2 · Las paredes encajan mejor debajo de las ventanas · Las estructuras caen al perder su último apoyo · Al girar con el botón derecho desaparece el punto blanco",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
