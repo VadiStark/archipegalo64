@@ -1,11 +1,11 @@
 {
- "version": "0.23.69",
+ "version": "0.23.70",
  "pck": "juego.pck",
- "tamano": 26666328,
- "sha256": "0f02a0f2f1c77fabdfeee3d532da280722c1b6c00c7df863e0c3e782c89c1f48",
+ "tamano": 24213488,
+ "sha256": "45293e2ebd7d99232be5adf32999b79431fa70734d6a91342ab843d42a28f194",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Los seis sellos · Las iglesias sumergidas llevan emblemas distintos. Pulsa L junto al destello para leer una pista y Mayús + L para seguir la ruta. En la aldea, examina el libro. Regresa a la iglesia, pica la losa iluminada y pulsa L junto al hueco. K abre la bitácora. Al reunir las seis improntas, vuelve a casa en Tres Campanas.",
+ "notas": "Pulsa V para editar el contorno de tus paneles · Mantén el botón derecho para girar la cámara mientras editas · Conecta paredes por debajo y ajusta pisos y techos en diagonal · Pulsa E para interactuar o mantenla para mover objetos · En supervivencia, arrastra los objetos para organizar tu mochila · En creativo, busca por categorías en la mochila compacta · Los materiales se mueven al caer y juntarse · Las excavaciones vuelven a verse al cargar el terreno · F2 aligera la vegetación y las sombras sin reducir el retrato · Pulsa K para consultar la bitácora de los seis sellos",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
