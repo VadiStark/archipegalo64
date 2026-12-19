@@ -1,11 +1,11 @@
 {
- "version": "0.23.79",
+ "version": "0.23.80",
  "pck": "juego.pck",
- "tamano": 25191888,
- "sha256": "791f497beffc0c095463c0e0f6498ea6b9d152035ef9bce4b6640c46726a84a7",
+ "tamano": 25206880,
+ "sha256": "21059cfeb10e5a46f72758522b964029d354bf538f50d1bcdaf37a21a9cb4b97",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Voces de la marea · Abre el libro con E junto al destello y ciérralo con Esc. Prueba A o B y guarda el plano en la mochila. Recupera el cañón de un galeón y fabrícalo en Crear → Planos. En tierra usa E en el asiento, A y D para girar, W y S para apuntar y espacio para disparar. Cristales iluminados en Caleta, barcos e iglesias desgastados y desmontaje pieza por pieza. La campana se puede llevar y colocar.",
+ "notas": "Vigías de Caleta · Sigue el haz del faro de 55 metros y explora las iglesias con sacristía y órgano. Busca a Tomás en Caleta del Anzuelo y usa E para aprender sus tres circuitos. Recupera piezas con el pico y vuelve a colocarlas. Los vecinos trabajan y encienden luces. Nuevas ruinas, palmeras más altas y el canto de la ballena. Cuidado con las fauces del rape.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
