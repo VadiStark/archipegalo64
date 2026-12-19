@@ -1,11 +1,11 @@
 {
- "version": "0.23.74",
+ "version": "0.23.75",
  "pck": "juego.pck",
- "tamano": 24357936,
- "sha256": "24a2c96dc32a5cbac8e89aed173db801e96bf1dfce86ad47835758fa6ffb7f76",
+ "tamano": 25058592,
+ "sha256": "a1545f587fa6c66f76b494044797aecc2f20c79fe2be53272e2400f5acc8a2de",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Más fluidez al colocar paneles y editar esquinas · B cambia el grosor de paredes, pisos y tejados · Cada capa gasta una unidad. Un panel de madera cuesta 10 de su tipo · Recorta en 3D en la mesa y gira con el clic derecho · Mochila y cofre de 36 espacios con el mismo orden al abrirlos · Usa Ver sobrantes para retirar objetos de una mochila anterior · Recupera tus objetos antes de cinco minutos al morir",
+ "notas": "Edita esquinas con toda tu creación a la vista · Une paredes, suelos y tejados, con aleros y cierres triangulares · Alt y rueda ajustan el ancho del panel desde un lado · Puerta y ventana de arco, adoquín, sillería y aguja de pizarra · La mesa muestra lo que falta y ajusta el coste de construir · Pinturas con colores y diseños que conservan la textura · Suelta creaciones con Q para compartirlas y guárdalas en cofres · Mejor recogida al picar vetas y caminos de piedra · R solo gira la pieza que estás colocando · Nueva corteza y noches ocasionales de luna azul",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
