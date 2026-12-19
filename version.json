@@ -1,11 +1,11 @@
 {
- "version": "0.23.71",
+ "version": "0.23.72",
  "pck": "juego.pck",
- "tamano": 24267760,
- "sha256": "02328f88c2e1897ff76f54f8b9d02098ca8a3374a934dbab909adb025ddb132f",
+ "tamano": 24314640,
+ "sha256": "02887469a8960427c27b7dfa857cae1afc170e37ad4405f8ade3dfcf5410dee6",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "En creativo, pulsa U para construir pieza por pieza · Une las piezas con pernos, motores, pistones o pegamento · Conecta sensores y compuertas en tus propios circuitos · Pulsa Y para pausar o probar tu creación y F para guardarla · Encuentra piezas de la antigua ciudad al excavar en cuevas · Rook Inicio estrena su aspecto de surfista · Tu personaje se ve más nítido en la mochila, también con F2 · Las paredes encajan mejor debajo de las ventanas · Las estructuras caen al perder su último apoyo · Al girar con el botón derecho desaparece el punto blanco",
+ "notas": "Fabrica la Mesa de creación con 5 de madera y 1 de metal · Pulsa E en la mesa para diseñar en Supervivencia · Une piezas y añade motores, sensores o circuitos · Edita las esquinas de placas, láminas y tablas · Guarda planos con los materiales que necesita cada diseño · Usa Fabricar y sacar para llevar tu creación a la mochila · Al colocarla, su peso y resistencia dependen del material · Busca componentes en cuevas y restos de la antigua ciudad · Al guardar en Esquinas, los paneles sin apoyo se derrumban",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
