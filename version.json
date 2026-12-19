@@ -1,11 +1,11 @@
 {
- "version": "0.23.78",
+ "version": "0.23.79",
  "pck": "juego.pck",
- "tamano": 25149200,
- "sha256": "5ce6da1e94292bb48c6c6e35c82b59fbbf2a6632f40514ee23467d1f0fc1d808",
+ "tamano": 25191888,
+ "sha256": "791f497beffc0c095463c0e0f6498ea6b9d152035ef9bce4b6640c46726a84a7",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Puertos vivos · Entra en los barrios nuevos, habla con los vecinos y visita los corrales. En Caleta sube al faro y copia el circuito de la linterna. Busca los libros junto a los galeones, aldeas y templos hundidos. Pulsa E junto al destello y prueba el mecanismo para recuperar el carro o la baliza. Puedes editar los tres planos en la mesa de creación de la 0.23.77.",
+ "notas": "Voces de la marea · Abre el libro con E junto al destello y ciérralo con Esc. Prueba A o B y guarda el plano en la mochila. Recupera el cañón de un galeón y fabrícalo en Crear → Planos. En tierra usa E en el asiento, A y D para girar, W y S para apuntar y espacio para disparar. Cristales iluminados en Caleta, barcos e iglesias desgastados y desmontaje pieza por pieza. La campana se puede llevar y colocar.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
