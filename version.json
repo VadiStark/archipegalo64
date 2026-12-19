@@ -1,11 +1,11 @@
 {
- "version": "0.23.76",
+ "version": "0.23.77",
  "pck": "juego.pck",
- "tamano": 25041924,
- "sha256": "8a209a55f936818069e60c27806c74a35ec6727426ed46f74cdcea2e7368bb13",
+ "tamano": 25130032,
+ "sha256": "ef8727dc903d063334532351f3b2a682456736c72f8f14d1c32383396bb89aee",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Bastiones y naufragios · Explora siete aldeas abandonadas, entra en sus casas y busca talleres entre las torres. Hay murciélagos al anochecer, peces entre los arcos, iglesias con vitrales y grandes goletas. Apunta con el pico para recuperar materiales, lentes, bobinas y rotores para la mesa de creación. Puedes desmontar hasta el casco. El cofre conserva su botín. Pulsa L para investigar y K para abrir tu bitácora.",
+ "notas": "Mesa de creación con pruebas gratuitas, pausa y reinicio · Arrastra cables gratis entre compuertas, chips y uniones · Nuevos sensores, memoria, contadores y pulsos · Conecta cada tecla del asiento a la acción que elijas · Motores regulables, resortes y centro de masa · Duplica en espejo y cambia el tamaño o la pintura del grupo · Fabrica caucho con carbón y madera. La rueda añade metal · Esquinas al soltar y mejoras en la mochila y los cofres",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
