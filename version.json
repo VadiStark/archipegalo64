@@ -1,11 +1,11 @@
 {
- "version": "0.23.73",
+ "version": "0.23.74",
  "pck": "juego.pck",
- "tamano": 24345936,
- "sha256": "86dfacddf0eb05d460fb9da2f996697ea6004af7cf4f5c2d2cea02851fd8ed16",
+ "tamano": 24357936,
+ "sha256": "24a2c96dc32a5cbac8e89aed173db801e96bf1dfce86ad47835758fa6ffb7f76",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Planos del juego y edición libre en la Mesa de creación · Fabrica la mesa a mano con 5 de madera y 1 de piedra · Crea armas y herramientas a partir de un mango · Cada plano guardado ocupa una casilla de la mochila · Busca planos en cofres y comparte tus diseños · 20 muebles editables y una escalera de cinco peldaños · Arcos y columnas editables con las mismas reglas de apoyo · Usa R para inclinar paneles y B para cambiar el grosor · Coloca muebles junto a paredes y sobre terreno irregular · Las creaciones se apoyan en el suelo de las cuevas",
+ "notas": "Más fluidez al colocar paneles y editar esquinas · B cambia el grosor de paredes, pisos y tejados · Cada capa gasta una unidad. Un panel de madera cuesta 10 de su tipo · Recorta en 3D en la mesa y gira con el clic derecho · Mochila y cofre de 36 espacios con el mismo orden al abrirlos · Usa Ver sobrantes para retirar objetos de una mochila anterior · Recupera tus objetos antes de cinco minutos al morir",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
