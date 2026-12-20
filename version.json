@@ -1,11 +1,11 @@
 {
- "version": "0.23.81",
+ "version": "0.23.82",
  "pck": "juego.pck",
- "tamano": 25331248,
- "sha256": "db525dbcb6934c648c9121455b37fd1d843b828c8f722724b113a1079f50f320",
+ "tamano": 25359232,
+ "sha256": "f5d2439fcab56acb61ed0c2ba98ad50f8c83b61afbe1dca4eacf67119ca038f1",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Las criaturas ya no rompen estructuras al atacar · Los enemigos respetan los puentes y pisos de las aldeas · Tala un árbol, recoge su semilla y plántala en terreno libre · Pulsa R con la pala o la tierra para fijar el nivel del suelo · Las marionetas ven más lejos y pueden bajar de los árboles · Mejor encaje de paneles en esquinas y sobre ventanas · En creativo puedes fabricar en la mesa sin gastar materiales · En la mesa puedes seleccionar piezas y ver los cables con C · Ajusta el tamaño de las pinturas y colócalas donde apuntes · El adoquín vuelve a los senderos. También se hace con 4 piedras",
+ "notas": "Ya puedes pisar las chimeneas de la aldea sin hundirte · Al picar el tramo superior también se quita el apoyo de la tapa",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
