@@ -1,11 +1,11 @@
 {
- "version": "0.23.85",
+ "version": "0.23.86",
  "pck": "juego.pck",
- "tamano": 25389568,
- "sha256": "7888cf09f6debac717b006097b1e3a578ff986e96e771d84bfec37c8b4c37dc7",
+ "tamano": 25402432,
+ "sha256": "7a7a19056d4fc3670a9238b9b9993e3755c21cf67a8360fabc6abc0ad1f5ef83",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Solo huye la vaca que recibe el golpe",
+ "notas": "Las marionetas del bosque te acompañan al entrar al mundo",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
