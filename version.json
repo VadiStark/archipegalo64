@@ -1,11 +1,11 @@
 {
- "version": "0.23.80",
+ "version": "0.23.81",
  "pck": "juego.pck",
- "tamano": 25206880,
- "sha256": "21059cfeb10e5a46f72758522b964029d354bf538f50d1bcdaf37a21a9cb4b97",
+ "tamano": 25331248,
+ "sha256": "db525dbcb6934c648c9121455b37fd1d843b828c8f722724b113a1079f50f320",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Vigías de Caleta · Sigue el haz del faro de 55 metros y explora las iglesias con sacristía y órgano. Busca a Tomás en Caleta del Anzuelo y usa E para aprender sus tres circuitos. Recupera piezas con el pico y vuelve a colocarlas. Los vecinos trabajan y encienden luces. Nuevas ruinas, palmeras más altas y el canto de la ballena. Cuidado con las fauces del rape.",
+ "notas": "Las criaturas ya no rompen estructuras al atacar · Los enemigos respetan los puentes y pisos de las aldeas · Tala un árbol, recoge su semilla y plántala en terreno libre · Pulsa R con la pala o la tierra para fijar el nivel del suelo · Las marionetas ven más lejos y pueden bajar de los árboles · Mejor encaje de paneles en esquinas y sobre ventanas · En creativo puedes fabricar en la mesa sin gastar materiales · En la mesa puedes seleccionar piezas y ver los cables con C · Ajusta el tamaño de las pinturas y colócalas donde apuntes · El adoquín vuelve a los senderos. También se hace con 4 piedras",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
