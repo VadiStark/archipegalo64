@@ -1,11 +1,11 @@
 {
- "version": "0.23.83",
+ "version": "0.23.84",
  "pck": "juego.pck",
- "tamano": 25367856,
- "sha256": "6aa0ce4377884501828fa18b2e4c2eee301f9ad5ee8d9959209b7ceec6dd1f1b",
+ "tamano": 25389824,
+ "sha256": "fc2a2d9a147e72fb84949cc60bf945c6eb86fb05c89d07d492995dc0afc8ba21",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "El panel se ajusta al hueco triangular bajo el tejado · Las uniones respetan el ancho del panel recortado · Ya puedes pisar los toldos y balcones de la aldea",
+ "notas": "Las vacas cercanas huyen al golpear a una de la manada · Las vacas tienen vida y movimientos más suaves · Los golpes a criaturas y jugadores se sienten y se oyen",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
