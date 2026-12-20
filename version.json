@@ -1,11 +1,11 @@
 {
- "version": "0.23.82",
+ "version": "0.23.83",
  "pck": "juego.pck",
- "tamano": 25359232,
- "sha256": "f5d2439fcab56acb61ed0c2ba98ad50f8c83b61afbe1dca4eacf67119ca038f1",
+ "tamano": 25367856,
+ "sha256": "6aa0ce4377884501828fa18b2e4c2eee301f9ad5ee8d9959209b7ceec6dd1f1b",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Ya puedes pisar las chimeneas de la aldea sin hundirte · Al picar el tramo superior también se quita el apoyo de la tapa",
+ "notas": "El panel se ajusta al hueco triangular bajo el tejado · Las uniones respetan el ancho del panel recortado · Ya puedes pisar los toldos y balcones de la aldea",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
