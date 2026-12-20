@@ -1,11 +1,11 @@
 {
- "version": "0.23.84",
+ "version": "0.23.85",
  "pck": "juego.pck",
- "tamano": 25389824,
- "sha256": "fc2a2d9a147e72fb84949cc60bf945c6eb86fb05c89d07d492995dc0afc8ba21",
+ "tamano": 25389568,
+ "sha256": "7888cf09f6debac717b006097b1e3a578ff986e96e771d84bfec37c8b4c37dc7",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Las vacas cercanas huyen al golpear a una de la manada · Las vacas tienen vida y movimientos más suaves · Los golpes a criaturas y jugadores se sienten y se oyen",
+ "notas": "Solo huye la vaca que recibe el golpe",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
