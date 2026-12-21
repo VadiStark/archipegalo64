@@ -1,11 +1,11 @@
 {
- "version": "0.23.88",
+ "version": "0.23.89",
  "pck": "juego.pck",
- "tamano": 25405328,
- "sha256": "b5792c41e2fc467952ad2be0b94cef27287cd52f4c12d5f78ac8f191157d37db",
+ "tamano": 25427552,
+ "sha256": "f0055bdb3c6541ecf8e004acfa863181656f5711c419aa9f33840e415ab8c100",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Pulsa F3 para ver tu versión junto a las coordenadas",
+ "notas": "Primer pico con 9 de madera en total, incluida la mesa · Pueblos con paneles, muebles y ventanas del juego · Aparición sobre suelo firme",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
