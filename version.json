@@ -1,11 +1,11 @@
 {
- "version": "0.23.89",
+ "version": "0.23.90",
  "pck": "juego.pck",
- "tamano": 25427552,
- "sha256": "f0055bdb3c6541ecf8e004acfa863181656f5711c419aa9f33840e415ab8c100",
+ "tamano": 25428272,
+ "sha256": "1753db4de6a145734a1fa50f5570705f5b46dd3ccd4307c4848794b24733faca",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Primer pico con 9 de madera en total, incluida la mesa · Pueblos con paneles, muebles y ventanas del juego · Aparición sobre suelo firme",
+ "notas": "Mango de arma por 2 de madera · Mesa, mango y primer pico por 10 de madera en total · La vaca suelta la costilla en el suelo. Acércate para recogerla",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
