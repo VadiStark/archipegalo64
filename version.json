@@ -1,11 +1,11 @@
 {
- "version": "0.23.90",
+ "version": "0.23.91",
  "pck": "juego.pck",
- "tamano": 25428272,
- "sha256": "1753db4de6a145734a1fa50f5570705f5b46dd3ccd4307c4848794b24733faca",
+ "tamano": 25655888,
+ "sha256": "4efd12830de60d712e8b8e11675c1408d79fe71414ec506cc0f746c69d3ac8a2",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Mango de arma por 2 de madera · Mesa, mango y primer pico por 10 de madera en total · La vaca suelta la costilla en el suelo. Acércate para recogerla",
+ "notas": "Nueva gruta de hielo en las pantallas de carga · Mochila y mesas con nuevos colores y paisajes de las islas · Los planos muestran una silueta si te faltan materiales · Ahora es más fácil cavar tierra a mano. La pala sigue siendo mejor",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
