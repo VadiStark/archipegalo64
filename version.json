@@ -1,11 +1,11 @@
 {
- "version": "0.23.91",
+ "version": "0.23.92",
  "pck": "juego.pck",
- "tamano": 25655888,
- "sha256": "4efd12830de60d712e8b8e11675c1408d79fe71414ec506cc0f746c69d3ac8a2",
+ "tamano": 25579584,
+ "sha256": "7aa1ad45e9786516dfcccd33212d04c1defe2de1073536c2713851b08c0e2cc0",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Nueva gruta de hielo en las pantallas de carga · Mochila y mesas con nuevos colores y paisajes de las islas · Los planos muestran una silueta si te faltan materiales · Ahora es más fácil cavar tierra a mano. La pala sigue siendo mejor",
+ "notas": "Iglesias solitarias · Las cuatro aldeas de tierra dejan libre el paisaje, salvo los sectores con obras o cambios previos. Busca un libro opcional en el altar y un cofre con madera, carbón y bayas. Tomás conserva sus planos en Caleta del Anzuelo.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
