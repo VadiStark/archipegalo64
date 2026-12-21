@@ -1,11 +1,11 @@
 {
- "version": "0.23.87",
+ "version": "0.23.88",
  "pck": "juego.pck",
- "tamano": 25405152,
- "sha256": "01a89c4a9b5c0cbc2619fd4651efaaba256df0b2ff1d2627178590b6a7b97d0d",
+ "tamano": 25405328,
+ "sha256": "b5792c41e2fc467952ad2be0b94cef27287cd52f4c12d5f78ac8f191157d37db",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Ahora ves tu versión en la esquina al entrar al mundo · El sonido se detiene al salir, incluso con el juego en pausa",
+ "notas": "Pulsa F3 para ver tu versión junto a las coordenadas",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
