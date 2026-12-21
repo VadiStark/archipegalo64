@@ -1,11 +1,11 @@
 {
- "version": "0.23.86",
+ "version": "0.23.87",
  "pck": "juego.pck",
- "tamano": 25402432,
- "sha256": "7a7a19056d4fc3670a9238b9b9993e3755c21cf67a8360fabc6abc0ad1f5ef83",
+ "tamano": 25405152,
+ "sha256": "01a89c4a9b5c0cbc2619fd4651efaaba256df0b2ff1d2627178590b6a7b97d0d",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Las marionetas del bosque te acompañan al entrar al mundo",
+ "notas": "Ahora ves tu versión en la esquina al entrar al mundo · El sonido se detiene al salir, incluso con el juego en pausa",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
