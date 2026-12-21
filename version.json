@@ -1,11 +1,11 @@
 {
- "version": "0.23.93",
+ "version": "0.23.94",
  "pck": "juego.pck",
- "tamano": 25589872,
- "sha256": "aaaf659a59acf2eb386ff9a347148d7a7f25123fca6cda42e560889160563fc4",
+ "tamano": 25570720,
+ "sha256": "ec4b1f605d9b7e9a66584c560326e14a23feaea97b1c6d8ba0a0ae2050d25df2",
  "servidor": "3.140.222.166",
  "servidor_nombre": "Estados Unidos",
- "notas": "Descubrimientos de Rook · En supervivencia, pulsa I y abre Logros. Descubre qué puedes hacer con la madera y el carbón, usa una mesa propia o prestada y guarda tu primer plano. El progreso es personal y se conserva aunque gastes los materiales.",
+ "notas": "Bosque y cuevas · Busca «piso» en la mochila. Fabrica paneles y la cuerda de descenso en la mesa. Usa E para agarrarte o soltarte y W/S para trepar o bajar. Follaje con viento, nuevos gestos y sonidos, y mejoras de rendimiento en cuevas.",
  "motor": {
   "Windows": {
    "version": "4.7.2-a64",
