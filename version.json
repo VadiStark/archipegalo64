@@ -1,29 +1,29 @@
 {
- "version": "0.23.94",
- "pck": "juego.pck",
- "tamano": 25570720,
- "sha256": "ec4b1f605d9b7e9a66584c560326e14a23feaea97b1c6d8ba0a0ae2050d25df2",
- "servidor": "3.140.222.166",
- "servidor_nombre": "Estados Unidos",
- "notas": "Bosque y cuevas · Busca «piso» en la mochila. Fabrica paneles y la cuerda de descenso en la mesa. Usa E para agarrarte o soltarte y W/S para trepar o bajar. Follaje con viento, nuevos gestos y sonidos, y mejoras de rendimiento en cuevas.",
- "motor": {
-  "Windows": {
-   "version": "4.7.2-a64",
-   "archivo": "motor_windows.zip",
-   "tamano": 37860110,
-   "sha256": "bb2d4796559aa633d0a8148a369186ce1707200d71f2a7d80daf361d99717212"
+  "version": "0.23.95",
+  "pck": "juego.pck",
+  "tamano": 25637152,
+  "sha256": "a90c6fdff1e70f74fdd1c74b927900db7edb3c6341d20704fd6bdebec272a0b9",
+  "servidor": "3.140.222.166",
+  "servidor_nombre": "Estados Unidos",
+  "notas": "Rook estrena una silueta más compacta y movimientos nuevos. · Pasos, carrera, saltos y aterrizajes con más peso. · Nuevas brazadas, agarres de cuerda y golpes con herramientas.",
+  "motor": {
+    "Windows": {
+      "version": "4.7.2-a64",
+      "archivo": "motor_windows.zip",
+      "tamano": 37860110,
+      "sha256": "bb2d4796559aa633d0a8148a369186ce1707200d71f2a7d80daf361d99717212"
+    },
+    "Linux": {
+      "version": "4.7.2",
+      "archivo": "motor_linux.zip",
+      "tamano": 28311332,
+      "sha256": "664a52ce817b91ca5e4408eae6c90e242bf5746f8ef6bee351b1164c457a49bd"
+    }
   },
-  "Linux": {
-   "version": "4.7.2",
-   "archivo": "motor_linux.zip",
-   "tamano": 28311332,
-   "sha256": "664a52ce817b91ca5e4408eae6c90e242bf5746f8ef6bee351b1164c457a49bd"
+  "lanzador": {
+    "version": 4,
+    "archivo": "lanzador.pck",
+    "tamano": 50288,
+    "sha256": "b3b5220dc0697550bda6d0486795cb9f61f2fd0d924b0a519d321b3a5312d953"
   }
- },
- "lanzador": {
-  "version": 4,
-  "archivo": "lanzador.pck",
-  "tamano": 50288,
-  "sha256": "b3b5220dc0697550bda6d0486795cb9f61f2fd0d924b0a519d321b3a5312d953"
- }
 }
