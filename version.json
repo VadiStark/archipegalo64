@@ -1,11 +1,11 @@
 {
-  "version": "0.23.97",
+  "version": "0.23.98",
   "pck": "juego.pck",
-  "tamano": 25274992,
-  "sha256": "5fb6be052c0cf77b3a72906855eb4212ee432bea168cf442ea1d5be633c19079",
+  "tamano": 25401616,
+  "sha256": "419582a3f1d2c6e6682ae0840327956e5005bbb58b4a28db49a83c623951eb33",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Vetas más limpias con sus formas y destellos originales. · Al caer en lava vuelves a flotar. La lava sigue quemando. · Mantén Espacio y avanza para salir por una orilla baja.",
+  "notas": "Velo de jade gratis en Mis personajes. Pulsa O para equiparlo. · Náufraga y Bufón de Cobre con ropa desgastada y calzado nuevo.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
