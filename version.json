@@ -1,11 +1,11 @@
 {
-  "version": "0.23.98",
+  "version": "0.23.99",
   "pck": "juego.pck",
-  "tamano": 25401616,
-  "sha256": "419582a3f1d2c6e6682ae0840327956e5005bbb58b4a28db49a83c623951eb33",
+  "tamano": 25370560,
+  "sha256": "29ae96b9b3ce407efc0b017aef747feb3148c1c1f0159f8cbab8f40cb38adc25",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Velo de jade gratis en Mis personajes. Pulsa O para equiparlo. · Náufraga y Bufón de Cobre con ropa desgastada y calzado nuevo.",
+  "notas": "El metal común ahora sobresale de la roca con un acabado gris mate. · Las vetas siguen en su sitio y se extraen con el mismo pico.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
