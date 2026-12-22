@@ -1,11 +1,11 @@
 {
-  "version": "0.23.95",
+  "version": "0.23.96",
   "pck": "juego.pck",
-  "tamano": 25637152,
-  "sha256": "a90c6fdff1e70f74fdd1c74b927900db7edb3c6341d20704fd6bdebec272a0b9",
+  "tamano": 25281296,
+  "sha256": "4b6acc1708d864ae0ff22ebed14dbe13e82b8dcab308df957801f6ed50d09765",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Rook estrena una silueta más compacta y movimientos nuevos. · Pasos, carrera, saltos y aterrizajes con más peso. · Nuevas brazadas, agarres de cuerda y golpes con herramientas.",
+  "notas": "El cromo refleja luz azul y el titanio lanza un doble destello. · Nuevas formas de cristal en las vetas de cromo y titanio. · Árboles, arbustos y senderos de piedra con más detalle. · Corregimos huecos junto a los troncos y al excavar en laderas. · Marionetas más suaves y tonos más oscuros para zombi y vampiro. · Cavar tierra a mano toma dos segundos en supervivencia. · Armadura y barra azul en pausa. Conservas tus piezas guardadas.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
