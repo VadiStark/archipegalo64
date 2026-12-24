@@ -1,11 +1,11 @@
 {
-  "version": "0.23.102",
+  "version": "0.23.103",
   "pck": "juego.pck",
-  "tamano": 25499808,
-  "sha256": "13f661cd185c127d4e93f9c8ad94ee8bb12027bc7b5d2b35090d6f36abc639ee",
+  "tamano": 25471856,
+  "sha256": "4e4548b70c540473bb6aa72997f1e2b2f50ccfe5aa000b7cec5791ded350bf24",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Ajustamos la venda de Neish a la cabeza y cubrimos la nuca. · Corregimos el hueco del cuello de Rook al girar. · Rook ya no tiene pecas.",
+  "notas": "Puedes ver vetas expuestas desde más lejos en las cuevas. · Los minerales aparecen a distintas alturas y con menos frecuencia. · Busca cromo cerca de Y -85 y titanio cerca de Y -109. · Mejoramos el nado y la salida del agua y la lava. · Corregimos las rendijas entre la roca y la lava. · Los paneles frenan las corrientes de agua y lava. · Ajustamos las cubetas y las corrientes al volver a una zona.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
