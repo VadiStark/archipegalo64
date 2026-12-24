@@ -1,11 +1,11 @@
 {
-  "version": "0.23.101",
+  "version": "0.23.102",
   "pck": "juego.pck",
-  "tamano": 25495536,
-  "sha256": "f688b7c19e5bfaa810055d913d042736226cbc049891deb85e66bbeb7f35196a",
+  "tamano": 25499808,
+  "sha256": "13f661cd185c127d4e93f9c8ad94ee8bb12027bc7b5d2b35090d6f36abc639ee",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Neish significa «silencio de la noche». · Su velo y su turbante ahora comparten pliegues de lino gris.",
+  "notas": "Ajustamos la venda de Neish a la cabeza y cubrimos la nuca. · Corregimos el hueco del cuello de Rook al girar. · Rook ya no tiene pecas.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
