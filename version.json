@@ -1,11 +1,11 @@
 {
-  "version": "0.23.103",
+  "version": "0.23.104",
   "pck": "juego.pck",
-  "tamano": 25471856,
-  "sha256": "4e4548b70c540473bb6aa72997f1e2b2f50ccfe5aa000b7cec5791ded350bf24",
+  "tamano": 25492576,
+  "sha256": "83f511b0e6f574fe67691ab25594b0ea322c274fef58b00c3ca553efd077e1de",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Puedes ver vetas expuestas desde más lejos en las cuevas. · Los minerales aparecen a distintas alturas y con menos frecuencia. · Busca cromo cerca de Y -85 y titanio cerca de Y -109. · Mejoramos el nado y la salida del agua y la lava. · Corregimos las rendijas entre la roca y la lava. · Los paneles frenan las corrientes de agua y lava. · Ajustamos las cubetas y las corrientes al volver a una zona.",
+  "notas": "Consulta los usos y la potencia de cada herramienta en la mochila. · Mantén Shift o pulsa «Ver daño» para comparar tus golpes. · Mochila, Fabricar y Casillero estrenan un visor digital. · Rook explora las ruinas del bosque en el nuevo fondo de carga. · Verás menos mineral en los techos y las paredes de las cuevas. · Excava en la roca para descubrir las vetas ocultas.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
