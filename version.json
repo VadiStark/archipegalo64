@@ -1,11 +1,11 @@
 {
-  "version": "0.23.109",
+  "version": "0.23.110",
   "pck": "juego.pck",
-  "tamano": 25705904,
-  "sha256": "4335b183b63852eacb67bf32ea97141de01b371004bd18cfc69fb00e74fda950",
+  "tamano": 25696688,
+  "sha256": "70a3436d1affc6b241b37e504a8c70da7167b8e26d9d1b56cba4358549f6e837",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Las letras del fondo del personaje caen en cascada. · Al retirar la mira desaparece la grieta del golpe. · Mantén el clic y apunta a otro lugar para empezar otro corte. · Quita rosales silvestres con la mano y recoge de 1 a 3 rosas. · Los animales heridos conservan su lugar al excavar cerca. · Mejoran los choques de animales y enemigos con paredes y puertas. · Flores y pasto con texturas nuevas de 64 × 64. · Las rocas de metal en la superficie ya no tienen puntas blancas. · Rook Musgo mide 1,55 m y apoya mejor los pies al caminar.",
+  "notas": "Los paneles encajan mejor y conservan el tipo de madera. · Abre puertas con clic. Al cerrarlas ya no se cuela la luz. · Los árboles crecen en 30 minutos reales. El hacha acelera la tala. · Mantén el clic para seguir picando o talando. · Recoge arena del mar a mano. Para sacar piedra necesitas un pico. · Mejor agarre y movimiento al construir o atacar en primera persona. · Rook Musgo camina y respira con suavidad. Nuevo efecto en Casillero. · Las criaturas y los objetos dejan de encogerse al alejarte. · Noches y cuevas más oscuras. Un galgo de dos metros te observa. · Comer tiene sonido y el hornillo cuesta 10 piedras.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
