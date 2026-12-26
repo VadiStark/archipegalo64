@@ -1,11 +1,11 @@
 {
-  "version": "0.23.104",
+  "version": "0.23.105",
   "pck": "juego.pck",
-  "tamano": 25492576,
-  "sha256": "83f511b0e6f574fe67691ab25594b0ea322c274fef58b00c3ca553efd077e1de",
+  "tamano": 25667184,
+  "sha256": "77003aa487a1a35ba0ed6b2b02c05ac21fddb91bb8a779f9c18dec284a440f71",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Consulta los usos y la potencia de cada herramienta en la mochila. · Mantén Shift o pulsa «Ver daño» para comparar tus golpes. · Mochila, Fabricar y Casillero estrenan un visor digital. · Rook explora las ruinas del bosque en el nuevo fondo de carga. · Verás menos mineral en los techos y las paredes de las cuevas. · Excava en la roca para descubrir las vetas ocultas.",
+  "notas": "Mapa compartido renovado. Conservas tu mochila y tus skins. · Terreno libre de villas, edificios y ruinas automáticas. · Corta a distintas alturas y recoge madera según el tamaño del árbol. · Nuevos puercos y ovejas. Alimenta a las crías con bayas. · En creativo hay huevos para invocar animales y enemigos. · Corta el arbusto y recoge la baya al pasar. · Come con clic en la mochila o con el alimento en la mano. · Con saciedad alta recuperas vida. · Desentierra rosales y planta las rosas donde quieras. · Nuevas rocas, follaje y equipo de buceo en la Mesa.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
