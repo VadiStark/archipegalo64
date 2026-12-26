@@ -1,11 +1,11 @@
 {
-  "version": "0.23.112",
+  "version": "0.23.113",
   "pck": "juego.pck",
-  "tamano": 25665216,
-  "sha256": "2c255d31ba9cf0c9be005103f6630eb49d0264fef46671291b497b1341a7c46d",
+  "tamano": 25686272,
+  "sha256": "698ef7d15f72f89345349fedd0cb956d36c45fb0e8ddccd6d4fdfa7981754e32",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "El pasto ya no cubre los huecos al cavar entre dos secciones. · La partida vuelve a verse detrás de la mochila y sus pestañas. · El cofre y los circuitos también dejan ver la isla. · Las órbitas quedan fijas y solo se mueven los dos destellos. · Se conservan el Mundo 5 y tus construcciones.",
+  "notas": "Bienvenido a Archive 64. · Mundo 6 con mapa nuevo a escala terrestre y biomas por semilla. · En creativo, sube con Espacio y Shift hasta ver el planeta. · Baja con Ctrl o pulsa Esc para regresar desde el espacio. · La roca del suelo tiene relieve y se puede picar. · Las ranuras se vacían al gastar el último objeto. · Cubo de carga en HD, nuevos iconos y cifras uniformes. · Conservas tu perfil y tu inventario.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
@@ -21,9 +21,9 @@
     }
   },
   "lanzador": {
-    "version": 4,
+    "version": 5,
     "archivo": "lanzador.pck",
-    "tamano": 50288,
-    "sha256": "b3b5220dc0697550bda6d0486795cb9f61f2fd0d924b0a519d321b3a5312d953"
+    "tamano": 52640,
+    "sha256": "f9298a748c6ff7a6c33a9164a8281c59710d8beac679b927511409012e3ac3eb"
   }
 }
