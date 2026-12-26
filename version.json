@@ -1,11 +1,11 @@
 {
-  "version": "0.23.113",
+  "version": "0.23.114",
   "pck": "juego.pck",
-  "tamano": 25686272,
-  "sha256": "698ef7d15f72f89345349fedd0cb956d36c45fb0e8ddccd6d4fdfa7981754e32",
+  "tamano": 25687920,
+  "sha256": "e0f65e036279c26cda703b5e4c89b48b99370a470e4e28549741264ff15f9263",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Bienvenido a Archive 64. · Mundo 6 con mapa nuevo a escala terrestre y biomas por semilla. · En creativo, sube con Espacio y Shift hasta ver el planeta. · Baja con Ctrl o pulsa Esc para regresar desde el espacio. · La roca del suelo tiene relieve y se puede picar. · Las ranuras se vacían al gastar el último objeto. · Cubo de carga en HD, nuevos iconos y cifras uniformes. · Conservas tu perfil y tu inventario.",
+  "notas": "Mayús vuelve a acelerar al soltarla y pulsarla en órbita. · El planeta ocupa toda la ventana en HD y en modo retro. · Esc permite volver aunque sigas pulsando Espacio. · Mejoras al cruzar los polos y moverte lejos del origen. · Se comprueba el recorrido ante paredes a gran distancia. · La vista del planeta se actualiza al cambiar de semilla. · Se conserva el Mundo 6 con tus construcciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
