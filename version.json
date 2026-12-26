@@ -1,11 +1,11 @@
 {
-  "version": "0.23.111",
+  "version": "0.23.112",
   "pck": "juego.pck",
-  "tamano": 25665664,
-  "sha256": "c83b7c26340729d07c243e59385b12c2345d424b1a183bb847c55388d807d9f8",
+  "tamano": 25665216,
+  "sha256": "2c255d31ba9cf0c9be005103f6630eb49d0264fef46671291b497b1341a7c46d",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Nueva mochila, menús y barra de objetos con acabado retro · Órbitas animadas detrás del personaje y nueva pantalla de carga · Peces de colores y tiburones que cazan en el mar · Roca integrada en el terreno y minerales visibles por todos lados · Extrae las vetas por partes manteniendo el clic · Mejor agarre de herramientas y golpe de pico en primera persona · Tala más fluida con la mano y el hacha · Nuevos iconos de mano, semillas y madera · Ajustes al cambiar varias veces la calidad con F2 · Se conserva el mapa actual",
+  "notas": "El pasto ya no cubre los huecos al cavar entre dos secciones. · La partida vuelve a verse detrás de la mochila y sus pestañas. · El cofre y los circuitos también dejan ver la isla. · Las órbitas quedan fijas y solo se mueven los dos destellos. · Se conservan el Mundo 5 y tus construcciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
