@@ -1,11 +1,11 @@
 {
-  "version": "0.23.105",
+  "version": "0.23.106",
   "pck": "juego.pck",
-  "tamano": 25667184,
-  "sha256": "77003aa487a1a35ba0ed6b2b02c05ac21fddb91bb8a779f9c18dec284a440f71",
+  "tamano": 25669024,
+  "sha256": "ccadbce09e8e4dd3733a807580bb0c459cfda5d332b4aa07199aca3b7a704880",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Mapa compartido renovado. Conservas tu mochila y tus skins. · Terreno libre de villas, edificios y ruinas automáticas. · Corta a distintas alturas y recoge madera según el tamaño del árbol. · Nuevos puercos y ovejas. Alimenta a las crías con bayas. · En creativo hay huevos para invocar animales y enemigos. · Corta el arbusto y recoge la baya al pasar. · Come con clic en la mochila o con el alimento en la mano. · Con saciedad alta recuperas vida. · Desentierra rosales y planta las rosas donde quieras. · Nuevas rocas, follaje y equipo de buceo en la Mesa.",
+  "notas": "Al chocar con una pared se detienen los pasos y su gasto de comida. · Caminar consume poca comida. Correr consume más por metro. · Puedes correr con más de 30 puntos de saciedad en supervivencia. · Al cavar a mano se ocultan el porcentaje y el tiempo restante. · Al excavar, las grietas crecen en el punto de golpe. · Se ve mejor la costilla cruda que cae al suelo. · Se conserva el mapa actual.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
