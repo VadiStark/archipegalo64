@@ -1,11 +1,11 @@
 {
-  "version": "0.23.107",
+  "version": "0.23.108",
   "pck": "juego.pck",
-  "tamano": 25717184,
-  "sha256": "994f39641e32872afce169502095a702541a609e672cc5169d44a1c71f5295ac",
+  "tamano": 25726960,
+  "sha256": "32da07e70bfcf56fa853d967bfa160b9fcc465e620ba07ac0dcf5f5f9e4f1ad4",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Rook Musgo llega gratis al Casillero con su traje verde de bloques. · Conservas los tres diseños anteriores y tu selección actual.",
+  "notas": "Se distingue mejor dónde apuntas con la mano, el pico o la espada. · Al picar, las grietas se quedan en su sitio aunque muevas el ratón. · Fabrica tijeras con 4 de metal en la mesa de creación. · Nuevo aspecto para los arbustos de bayas y los rosales. · Corta un rosal con tijeras y obtén 2 o 3 rosas para plantar. · Usa la pala para llevarte el rosal entero sin dejar un hoyo. · Al sacar una planta se conservan las de al lado.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
