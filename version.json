@@ -1,11 +1,11 @@
 {
-  "version": "0.23.106",
+  "version": "0.23.107",
   "pck": "juego.pck",
-  "tamano": 25669024,
-  "sha256": "ccadbce09e8e4dd3733a807580bb0c459cfda5d332b4aa07199aca3b7a704880",
+  "tamano": 25717184,
+  "sha256": "994f39641e32872afce169502095a702541a609e672cc5169d44a1c71f5295ac",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Al chocar con una pared se detienen los pasos y su gasto de comida. · Caminar consume poca comida. Correr consume más por metro. · Puedes correr con más de 30 puntos de saciedad en supervivencia. · Al cavar a mano se ocultan el porcentaje y el tiempo restante. · Al excavar, las grietas crecen en el punto de golpe. · Se ve mejor la costilla cruda que cae al suelo. · Se conserva el mapa actual.",
+  "notas": "Rook Musgo llega gratis al Casillero con su traje verde de bloques. · Conservas los tres diseños anteriores y tu selección actual.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
