@@ -1,11 +1,11 @@
 {
-  "version": "0.23.117",
+  "version": "0.23.118",
   "pck": "juego.pck",
-  "tamano": 25785984,
-  "sha256": "9bd46a2e17b66392b91b35e71770ffa45fa018e692f1f6bbb24420381875cab7",
+  "tamano": 25830944,
+  "sha256": "a3e143b1669695a3a93513e62dc875a328d2e36f0beecd5203f61083c2baab96",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Vuela desde el suelo y aterriza en otra región del planeta. · Las costas y los biomas conservan su forma al ganar altura. · En órbita se pausa la búsqueda de cuevas y fauna terrestre. · Los pozos profundos tienen curvas y descansos de roca. · Mejoras de movimiento en cuevas y de texturas en las playas. · De noche se oyen grillos y búhos posados en los árboles. · Los búhos y zombis dejan carne que acelera el hambre 30 s. · Al plantar un árbol verás primero un brote pequeño. · Los pinos ya no tienen un cono sólido entre las ramas. · Conservas el Mundo 6, tus construcciones y tu inventario.",
+  "notas": "En creativo, sube a 120 km y pulsa H para volar a Ocre. · Baja con Ctrl y pulsa H para volver a tu órbita de salida. · En Ocre, elige arena roja, piedra o grava con 1, 2 y 3. · Clic para excavar y clic derecho para elevar el terreno. · Tu zona de prueba en Ocre se guarda en este equipo. · Nuevos planetas de perfil angular y estrellas clásicas. · El suelo de Ocre conserva sus tonos dorados al aterrizar. · La bruma distingue las zonas que aún te faltan por visitar. · Mejoras de cámara, movimiento y colisiones tras el vuelo. · Conservas el Mundo 6, tus construcciones y tu inventario.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
