@@ -1,11 +1,11 @@
 {
-  "version": "0.23.115",
+  "version": "0.23.116",
   "pck": "juego.pck",
-  "tamano": 25693280,
-  "sha256": "f266dcf2ded3f55defc477f2afde5ee599416f775dcedd3ddee24984ff023d9d",
+  "tamano": 25693376,
+  "sha256": "af9a48f646a6e471d97f885542394e486f0f9d7d37a35e72bbaedc7872fc7fb3",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "En órbita se distinguen las construcciones y los cambios del terreno. · Explora la corteza, el manto y el núcleo bajo tus pies. · Conservas tu partida del Mundo 6. · La mochila y los menús se centran al cambiar de pantalla. · Tu mano refleja lo que entra y sale de la barra rápida. · El relleno respeta el espacio que ocupan los jugadores. · Excavar piedra o pizarra a mano ya no da minerales. · Al reaparecer recuperas el control y el aire. El bote queda libre. · Las puertas respetan tu espacio y los escudos conservan su desgaste. · Se corrigieron las criaturas y la pesca lejos del inicio.",
+  "notas": "La mochila y sus pestañas dejan más espacio para ver el mundo. · El lanzador muestra una sola ventana de novedades. · Se conservan el Mundo 6 y tus construcciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
@@ -21,9 +21,9 @@
     }
   },
   "lanzador": {
-    "version": 5,
+    "version": 6,
     "archivo": "lanzador.pck",
-    "tamano": 52640,
-    "sha256": "f9298a748c6ff7a6c33a9164a8281c59710d8beac679b927511409012e3ac3eb"
+    "tamano": 52384,
+    "sha256": "d4789e64ed73649a0d493b70836c83873ca77ad965af281bd880881787369ccd"
   }
 }
