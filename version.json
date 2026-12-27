@@ -1,11 +1,11 @@
 {
-  "version": "0.23.116",
+  "version": "0.23.117",
   "pck": "juego.pck",
-  "tamano": 25693376,
-  "sha256": "af9a48f646a6e471d97f885542394e486f0f9d7d37a35e72bbaedc7872fc7fb3",
+  "tamano": 25785984,
+  "sha256": "9bd46a2e17b66392b91b35e71770ffa45fa018e692f1f6bbb24420381875cab7",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "La mochila y sus pestañas dejan más espacio para ver el mundo. · El lanzador muestra una sola ventana de novedades. · Se conservan el Mundo 6 y tus construcciones.",
+  "notas": "Vuela desde el suelo y aterriza en otra región del planeta. · Las costas y los biomas conservan su forma al ganar altura. · En órbita se pausa la búsqueda de cuevas y fauna terrestre. · Los pozos profundos tienen curvas y descansos de roca. · Mejoras de movimiento en cuevas y de texturas en las playas. · De noche se oyen grillos y búhos posados en los árboles. · Los búhos y zombis dejan carne que acelera el hambre 30 s. · Al plantar un árbol verás primero un brote pequeño. · Los pinos ya no tienen un cono sólido entre las ramas. · Conservas el Mundo 6, tus construcciones y tu inventario.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
