@@ -1,11 +1,11 @@
 {
-  "version": "0.23.114",
+  "version": "0.23.115",
   "pck": "juego.pck",
-  "tamano": 25687920,
-  "sha256": "e0f65e036279c26cda703b5e4c89b48b99370a470e4e28549741264ff15f9263",
+  "tamano": 25693280,
+  "sha256": "f266dcf2ded3f55defc477f2afde5ee599416f775dcedd3ddee24984ff023d9d",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Mayús vuelve a acelerar al soltarla y pulsarla en órbita. · El planeta ocupa toda la ventana en HD y en modo retro. · Esc permite volver aunque sigas pulsando Espacio. · Mejoras al cruzar los polos y moverte lejos del origen. · Se comprueba el recorrido ante paredes a gran distancia. · La vista del planeta se actualiza al cambiar de semilla. · Se conserva el Mundo 6 con tus construcciones.",
+  "notas": "En órbita se distinguen las construcciones y los cambios del terreno. · Explora la corteza, el manto y el núcleo bajo tus pies. · Conservas tu partida del Mundo 6. · La mochila y los menús se centran al cambiar de pantalla. · Tu mano refleja lo que entra y sale de la barra rápida. · El relleno respeta el espacio que ocupan los jugadores. · Excavar piedra o pizarra a mano ya no da minerales. · Al reaparecer recuperas el control y el aire. El bote queda libre. · Las puertas respetan tu espacio y los escudos conservan su desgaste. · Se corrigieron las criaturas y la pesca lejos del inicio.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
