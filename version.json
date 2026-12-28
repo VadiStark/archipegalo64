@@ -1,11 +1,11 @@
 {
-  "version": "0.23.120",
+  "version": "0.23.121",
   "pck": "juego.pck",
-  "tamano": 26011840,
-  "sha256": "775d744f1947a963f197eba663f24b4b9eaebe498312cc09c3848c5603cef5e2",
+  "tamano": 26035088,
+  "sha256": "a38925e3f32820d77ba4792c1c5dc13f7cad997a1766fe5538d02ee8b209f218",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Ya puedes vivir en Ocre en supervivencia o en creativo. · Vuela entre Tierra y Ocre siguiendo las coordenadas de F3. · Al volver a entrar, retomas tu viaje en Ocre o en el espacio. · Mantén F3 y pulsa C para copiar tu ubicación y compartirla. · El dueño puede usar el código para llegar hasta ti. · Menos pausas al salir del planeta y al volver a la superficie. · Mejor apoyo en las pendientes y los polos de Ocre. · Mejoras en las uniones de biomas y al recuperar materiales. · El Mundo 6 conserva tus construcciones y tu mochila.",
+  "notas": "En creativo, pulsa dos veces Espacio en el aire para caer. · Ganas velocidad y el aire te frena al acercarte al suelo. · La reentrada a gran velocidad deja una estela de fuego. · Mejor apoyo al correr y al agacharte en pendientes y cuevas. · Los túneles excavados en Ocre respetan mejor techos y paredes. · Se conserva el avance de la minería al volver a entrar. · Mejoras en los montones de objetos y el desgaste de herramientas. · Corregimos la nieve y los efectos del clima al cambiar de planeta. · Menos pausas al aterrizar en una zona nueva. · El Mundo 6 conserva el mapa y tus construcciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
