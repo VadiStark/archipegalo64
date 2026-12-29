@@ -1,11 +1,11 @@
 {
-  "version": "0.23.122",
+  "version": "0.23.123",
   "pck": "juego.pck",
-  "tamano": 26047088,
-  "sha256": "0b9c16b4ae3f475810866242c31728a567dcb4622aed5068acbe0e89e02bd568",
+  "tamano": 26047328,
+  "sha256": "b5403a4a0a29bb4b39f784571142e65502848996377661c7476c4d2cf5622354",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "El cubo de carga sigue girando al preparar el mundo en Windows. · El fuego de la primera caída en Ocre se prepara al entrar. · Los pisos lejanos encajan mejor al volver del espacio. · La mira y la vista previa coinciden al unir tablas giradas. · Se corrigen las franjas en la madera y los cimientos lejanos. · Menos sombras falsas al girar la cámara sobre pisos lejanos. · El piso y su cimiento ya no se bloquean por la altura del suelo. · Mejor apoyo al caminar sobre juntas en Tierra y Ocre. · El Mundo 6 conserva la partida y tus construcciones.",
+  "notas": "Menos pausas al ver las primeras rocas de la sabana en Tierra. · Menos tirones al construir la primera pasarela en Ocre. · Se conservan el Mundo 6, tu mochila y tus construcciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
