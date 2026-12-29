@@ -1,11 +1,11 @@
 {
-  "version": "0.23.121",
+  "version": "0.23.122",
   "pck": "juego.pck",
-  "tamano": 26035088,
-  "sha256": "a38925e3f32820d77ba4792c1c5dc13f7cad997a1766fe5538d02ee8b209f218",
+  "tamano": 26047088,
+  "sha256": "0b9c16b4ae3f475810866242c31728a567dcb4622aed5068acbe0e89e02bd568",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "En creativo, pulsa dos veces Espacio en el aire para caer. · Ganas velocidad y el aire te frena al acercarte al suelo. · La reentrada a gran velocidad deja una estela de fuego. · Mejor apoyo al correr y al agacharte en pendientes y cuevas. · Los túneles excavados en Ocre respetan mejor techos y paredes. · Se conserva el avance de la minería al volver a entrar. · Mejoras en los montones de objetos y el desgaste de herramientas. · Corregimos la nieve y los efectos del clima al cambiar de planeta. · Menos pausas al aterrizar en una zona nueva. · El Mundo 6 conserva el mapa y tus construcciones.",
+  "notas": "El cubo de carga sigue girando al preparar el mundo en Windows. · El fuego de la primera caída en Ocre se prepara al entrar. · Los pisos lejanos encajan mejor al volver del espacio. · La mira y la vista previa coinciden al unir tablas giradas. · Se corrigen las franjas en la madera y los cimientos lejanos. · Menos sombras falsas al girar la cámara sobre pisos lejanos. · El piso y su cimiento ya no se bloquean por la altura del suelo. · Mejor apoyo al caminar sobre juntas en Tierra y Ocre. · El Mundo 6 conserva la partida y tus construcciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
