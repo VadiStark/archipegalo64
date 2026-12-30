@@ -1,11 +1,11 @@
 {
-  "version": "0.23.125",
+  "version": "0.23.126",
   "pck": "juego.pck",
-  "tamano": 26316576,
-  "sha256": "37a64a0776b8545f7ea9061abaa0a30d7563a8899898378bf6aae3d0593a016c",
+  "tamano": 26169232,
+  "sha256": "5932d7ccc995b2491e9aac89b0dac257fab75d4ad49e161e3536b6ffd565f077",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "La cámara mantiene el paisaje estable al aterrizar lejos. · Moverte y apuntar es más preciso en Tierra y Ocre. · Los animales y enemigos avanzan sin saltos a gran distancia. · Verás mejor el movimiento de otros jugadores al explorar. · Archive 64 estrena título, icono y una pradera con Ocre al fondo. · Se conservan el Mundo 6, tu mochila y tus construcciones.",
+  "notas": "En el espacio conservas el impulso y puedes girar libremente. · Doble Espacio o doble Enter para soltar el vuelo creativo. · Fuera de la atmósfera, F3 muestra coordenadas galácticas. · Ocre se retira para rehacerlo. Vuelves a Tierra con tu mochila. · Corregimos la minería de carbón y los atascos en cuevas. · Una caída a gran velocidad puede dejar un cráter. · F2 alterna entre HD y 64, incluida la interfaz. · Mejoramos el viento, los animales y el volumen al minar. · Rook azul estrena carrera. De noche, lleva una antorcha. · Conservamos el Mundo 6 y tus construcciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
