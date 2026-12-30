@@ -1,11 +1,11 @@
 {
-  "version": "0.23.124",
+  "version": "0.23.125",
   "pck": "juego.pck",
-  "tamano": 26074736,
-  "sha256": "231b44f37c34488760dfcf5a3e030bc953470a4029cc80d158a32e06098c4b2f",
+  "tamano": 26316576,
+  "sha256": "37a64a0776b8545f7ea9061abaa0a30d7563a8899898378bf6aae3d0593a016c",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Mira abajo y mantén W para caer en picada. Suelta W para frenar. · El fuego de reentrada crece con la velocidad dentro de la atmósfera. · En supervivencia un impacto fuerte puede matarte en ambos planetas. · En el espacio puedes pasar a supervivencia y conservar el impulso. · Vigila el oxígeno. En el vacío se agota en 15 segundos. · Mejoras de cámara, puntería y terreno al cruzar el meridiano. · Al aterrizar entre pinos puedes ver mejor al personaje. · F2 estrena neblina violeta de noche, píxel fino y menús nítidos. · Mejoras de carga inicial, sonido y reanudación tras desconectarte. · Se conservan el Mundo 6, tu mochila y tus construcciones.",
+  "notas": "La cámara mantiene el paisaje estable al aterrizar lejos. · Moverte y apuntar es más preciso en Tierra y Ocre. · Los animales y enemigos avanzan sin saltos a gran distancia. · Verás mejor el movimiento de otros jugadores al explorar. · Archive 64 estrena título, icono y una pradera con Ocre al fondo. · Se conservan el Mundo 6, tu mochila y tus construcciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
@@ -21,9 +21,9 @@
     }
   },
   "lanzador": {
-    "version": 6,
+    "version": 8,
     "archivo": "lanzador.pck",
-    "tamano": 52384,
-    "sha256": "d4789e64ed73649a0d493b70836c83873ca77ad965af281bd880881787369ccd"
+    "tamano": 429168,
+    "sha256": "fa2e8d6c6d83523e7f07419dbf34387d59f65169891a0ff4d761e5c1b4db66da"
   }
 }
