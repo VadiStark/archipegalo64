@@ -1,11 +1,11 @@
 {
-  "version": "0.23.126",
+  "version": "0.23.127",
   "pck": "juego.pck",
-  "tamano": 26169232,
-  "sha256": "5932d7ccc995b2491e9aac89b0dac257fab75d4ad49e161e3536b6ffd565f077",
+  "tamano": 26093360,
+  "sha256": "a8990031ed26912792924edfebd72182c0f48d3fc6777d929507f9b4cd117e29",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "En el espacio conservas el impulso y puedes girar libremente. · Doble Espacio o doble Enter para soltar el vuelo creativo. · Fuera de la atmósfera, F3 muestra coordenadas galácticas. · Ocre se retira para rehacerlo. Vuelves a Tierra con tu mochila. · Corregimos la minería de carbón y los atascos en cuevas. · Una caída a gran velocidad puede dejar un cráter. · F2 alterna entre HD y 64, incluida la interfaz. · Mejoramos el viento, los animales y el volumen al minar. · Rook azul estrena carrera. De noche, lleva una antorcha. · Conservamos el Mundo 6 y tus construcciones.",
+  "notas": "La Luna que ves desde la Tierra ya se puede visitar. · En creativo, apunta a la Luna y vuela con W y Mayús en el espacio. · Mina roca lunar y construye con las herramientas de tu mochila. · En la Luna hay menos gravedad. Vigila tu oxígeno. · En supervivencia, acercarte al Sol te quema. · Rook sigue la cámara en vuelo y conserva el giro al flotar. · Rook de bloques se retira. Si lo usabas, tendrás el Rook azul. · Nuevo sonido de impacto y volumen equilibrado en ambas cámaras. · Menos tirones al excavar y correcciones en nieve y petróleo. · Se conservan el Mundo 6, los inventarios y las construcciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
