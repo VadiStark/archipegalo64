@@ -1,11 +1,11 @@
 {
-  "version": "0.23.123",
+  "version": "0.23.124",
   "pck": "juego.pck",
-  "tamano": 26047328,
-  "sha256": "b5403a4a0a29bb4b39f784571142e65502848996377661c7476c4d2cf5622354",
+  "tamano": 26074736,
+  "sha256": "231b44f37c34488760dfcf5a3e030bc953470a4029cc80d158a32e06098c4b2f",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Menos pausas al ver las primeras rocas de la sabana en Tierra. · Menos tirones al construir la primera pasarela en Ocre. · Se conservan el Mundo 6, tu mochila y tus construcciones.",
+  "notas": "Mira abajo y mantén W para caer en picada. Suelta W para frenar. · El fuego de reentrada crece con la velocidad dentro de la atmósfera. · En supervivencia un impacto fuerte puede matarte en ambos planetas. · En el espacio puedes pasar a supervivencia y conservar el impulso. · Vigila el oxígeno. En el vacío se agota en 15 segundos. · Mejoras de cámara, puntería y terreno al cruzar el meridiano. · Al aterrizar entre pinos puedes ver mejor al personaje. · F2 estrena neblina violeta de noche, píxel fino y menús nítidos. · Mejoras de carga inicial, sonido y reanudación tras desconectarte. · Se conservan el Mundo 6, tu mochila y tus construcciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
