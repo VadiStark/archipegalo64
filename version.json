@@ -1,11 +1,11 @@
 {
-  "version": "0.23.129",
+  "version": "0.23.130",
   "pck": "juego.pck",
-  "tamano": 26739104,
-  "sha256": "28b72b71552c4cf8033af65035c2e0ca5917c3dcb7c1a01c75fbd7706f8d5100",
+  "tamano": 26741984,
+  "sha256": "e67f566cb1595d45ac57f45bbc8accf636df8ae1611ff16716be0a988b0f4b9f",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Las caídas fuertes ahora dañan paredes y techos cercanos. · La velocidad y la distancia determinan el daño del impacto. · Los escudos siguen protegiendo las construcciones. · Ya puedes cruzar túneles que te hacían retroceder al caminar. · Mejoran las colisiones junto al lecho marino. · La Tierra y la Luna crecen de forma gradual al acercarte. · Se reduce el trabajo de dibujo durante la primera carga. · La Luna oculta las estrellas que están detrás de ella. · Se conserva el Mundo 6 con tus objetos y construcciones.",
+  "notas": "Menos pausas al girar la cámara dentro de las cuevas. · La bajada a la Tierra es más fluida al cambiar la luz. · El Sol tiene un halo suave que se atenúa con las nubes. · Desde la Tierra se ven más suaves las manchas de la Luna. · Se conserva el Mundo 6 con tus objetos y construcciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
