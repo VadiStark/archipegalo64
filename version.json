@@ -1,11 +1,11 @@
 {
-  "version": "0.23.127",
+  "version": "0.23.128",
   "pck": "juego.pck",
-  "tamano": 26093360,
-  "sha256": "a8990031ed26912792924edfebd72182c0f48d3fc6777d929507f9b4cd117e29",
+  "tamano": 26648224,
+  "sha256": "eecaf6e95942610ea2ad5d760f25b8dedb5190fff5013cf2ae426cf879c1f264",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "La Luna que ves desde la Tierra ya se puede visitar. · En creativo, apunta a la Luna y vuela con W y Mayús en el espacio. · Mina roca lunar y construye con las herramientas de tu mochila. · En la Luna hay menos gravedad. Vigila tu oxígeno. · En supervivencia, acercarte al Sol te quema. · Rook sigue la cámara en vuelo y conserva el giro al flotar. · Rook de bloques se retira. Si lo usabas, tendrás el Rook azul. · Nuevo sonido de impacto y volumen equilibrado en ambas cámaras. · Menos tirones al excavar y correcciones en nieve y petróleo. · Se conservan el Mundo 6, los inventarios y las construcciones.",
+  "notas": "El carbón y los minerales van a tu mochila al extraerlos. · Si la mochila está llena, el sobrante cae a tus pies. · Rook sigue visible al cambiar de cámara a gran altura. · Amanece a distintas horas según tu posición en la Tierra. · La noche es algo más clara. El Sol también te ilumina en órbita. · La Luna es más clara y sus cráteres se ven desde lejos. · El daño depende de la velocidad. Un salto lunar normal es seguro. · Los impactos fuertes levantan fragmentos del suelo. · Se oye el viento al caer en la atmósfera. En la Luna cesan las gotas. · Se conserva el Mundo 6 con tus cosas y construcciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
