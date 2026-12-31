@@ -1,11 +1,11 @@
 {
-  "version": "0.23.128",
+  "version": "0.23.129",
   "pck": "juego.pck",
-  "tamano": 26648224,
-  "sha256": "eecaf6e95942610ea2ad5d760f25b8dedb5190fff5013cf2ae426cf879c1f264",
+  "tamano": 26739104,
+  "sha256": "28b72b71552c4cf8033af65035c2e0ca5917c3dcb7c1a01c75fbd7706f8d5100",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "El carbón y los minerales van a tu mochila al extraerlos. · Si la mochila está llena, el sobrante cae a tus pies. · Rook sigue visible al cambiar de cámara a gran altura. · Amanece a distintas horas según tu posición en la Tierra. · La noche es algo más clara. El Sol también te ilumina en órbita. · La Luna es más clara y sus cráteres se ven desde lejos. · El daño depende de la velocidad. Un salto lunar normal es seguro. · Los impactos fuertes levantan fragmentos del suelo. · Se oye el viento al caer en la atmósfera. En la Luna cesan las gotas. · Se conserva el Mundo 6 con tus cosas y construcciones.",
+  "notas": "Las caídas fuertes ahora dañan paredes y techos cercanos. · La velocidad y la distancia determinan el daño del impacto. · Los escudos siguen protegiendo las construcciones. · Ya puedes cruzar túneles que te hacían retroceder al caminar. · Mejoran las colisiones junto al lecho marino. · La Tierra y la Luna crecen de forma gradual al acercarte. · Se reduce el trabajo de dibujo durante la primera carga. · La Luna oculta las estrellas que están detrás de ella. · Se conserva el Mundo 6 con tus objetos y construcciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
