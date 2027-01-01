@@ -1,11 +1,11 @@
 {
-  "version": "0.23.131",
+  "version": "0.23.132",
   "pck": "juego.pck",
-  "tamano": 26744944,
-  "sha256": "825c71104655efd74237394e64372184f8113dcf754e5ce31d7ee3421f7d398b",
+  "tamano": 27038624,
+  "sha256": "2b0ffd83a5711188f7db3513b3bc873527d20c550e704b98cab58c8288548d45",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Menos pausas al girar en cuevas con varias aberturas. · El juego prepara la luz de las galerías antes de entrar. · Mejoras al aterrizar en la Tierra después de volar por el espacio. · Se conserva el Mundo 6 con tus objetos y construcciones.",
+  "notas": "Menos pausas al teletransportarte a cuevas. · Rook lleva un MP3 con audífonos y altavoz de proximidad. · Pulsa M para escuchar listas y componer tus propios temas. · Los minerales caen al suelo y se recogen al acercarte. · Al talar un árbol, el búho busca otra rama o se aleja. · La Tierra y la Luna crecen de forma gradual al acercarte. · El Sol y la Luna mantienen el rumbo al salir al espacio. · El aire frena el giro al caer. Mejor luz nocturna y horizonte lunar. · Se conserva el Mundo 6 con tus objetos y construcciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
