@@ -1,11 +1,11 @@
 {
-  "version": "0.23.133",
+  "version": "0.23.134",
   "pck": "juego.pck",
-  "tamano": 27038336,
-  "sha256": "52f73557d6043bff779082c4a29468f369e5afe42edbe54e54bc38e73590593a",
+  "tamano": 27038560,
+  "sha256": "d7f70480518d96db11d264f922152c32935f531d2ce0ca32037a304f9d51ccea",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "El TP prepara el terreno de los fluidos por partes. · Giros en HD más fluidos en cuevas con petróleo y antorchas. · Menos pausas al cruzar la sombra de la Luna. · Se conserva el Mundo 6 con tus objetos y construcciones.",
+  "notas": "Menos pausas al bajar del espacio a la Tierra. · Se conserva el Mundo 6 con tus objetos y construcciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
