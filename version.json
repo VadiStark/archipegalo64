@@ -1,11 +1,11 @@
 {
-  "version": "0.23.130",
+  "version": "0.23.131",
   "pck": "juego.pck",
-  "tamano": 26741984,
-  "sha256": "e67f566cb1595d45ac57f45bbc8accf636df8ae1611ff16716be0a988b0f4b9f",
+  "tamano": 26744944,
+  "sha256": "825c71104655efd74237394e64372184f8113dcf754e5ce31d7ee3421f7d398b",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Menos pausas al girar la cámara dentro de las cuevas. · La bajada a la Tierra es más fluida al cambiar la luz. · El Sol tiene un halo suave que se atenúa con las nubes. · Desde la Tierra se ven más suaves las manchas de la Luna. · Se conserva el Mundo 6 con tus objetos y construcciones.",
+  "notas": "Menos pausas al girar en cuevas con varias aberturas. · El juego prepara la luz de las galerías antes de entrar. · Mejoras al aterrizar en la Tierra después de volar por el espacio. · Se conserva el Mundo 6 con tus objetos y construcciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
