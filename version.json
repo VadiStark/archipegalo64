@@ -1,11 +1,11 @@
 {
-  "version": "0.23.135",
+  "version": "0.23.136",
   "pck": "juego.pck",
-  "tamano": 27049424,
-  "sha256": "0352cd6f83fffd798eebf72dd9328a59d513604928f4850ac11bfe55647f7857",
+  "tamano": 27049856,
+  "sha256": "bdd6669ff923dac037ed8753be93467f7dcf0f01d608d0c9c4ed11787b935f16",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "La Tierra orbita el Sol y la Luna gira alrededor de la Tierra. · La Luna conserva la misma cara hacia la Tierra y tiene hora local. · Las estrellas blancas son soles a los que puedes viajar. · Si te acercas a uno, verás su luz y sentirás su calor. · Al salir al espacio conservas el impulso del planeta. · F3 + C guarda tu ubicación en el suelo o en el espacio. · Los códigos de suelo anteriores siguen apuntando al mismo lugar. · Se conserva el Mundo 6 con tus construcciones y objetos.",
+  "notas": "La primera entrada desde la Luna prepara menos recursos de la Tierra. · El juego prepara el dibujo del espacio antes del primer TP. · Se conservan el Mundo 6, tu personaje y tus construcciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
