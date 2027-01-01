@@ -1,11 +1,11 @@
 {
-  "version": "0.23.136",
+  "version": "0.23.137",
   "pck": "juego.pck",
-  "tamano": 27049856,
-  "sha256": "bdd6669ff923dac037ed8753be93467f7dcf0f01d608d0c9c4ed11787b935f16",
+  "tamano": 27440336,
+  "sha256": "ccccae5539d19369346fb9bdbd0f35fc0d9aa7e1eb762bf337dcea88d1a441ca",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "La primera entrada desde la Luna prepara menos recursos de la Tierra. · El juego prepara el dibujo del espacio antes del primer TP. · Se conservan el Mundo 6, tu personaje y tus construcciones.",
+  "notas": "Explora el Osario de Rook entre nubes de polvo verde. · Entra por los ojos del cráneo y descubre sus cavernas. · Mina Hueso de Eón y recógelo del suelo en supervivencia. · Hay un recuerdo escondido dentro del cráneo. · En creativo, mantén Shift para triplicar el vuelo rápido. · Viaja a la nebulosa Añil que ves en el cielo nocturno. · Al despegar conservas el impulso del mundo que dejas atrás. · Al caer en la Luna ya no te frena el aire. · Las fases de la Luna y los eclipses cambian la luz. · Conservas el Mundo 6 con tus construcciones y excavaciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
