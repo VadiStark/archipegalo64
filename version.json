@@ -1,11 +1,11 @@
 {
-  "version": "0.23.137",
+  "version": "0.23.138",
   "pck": "juego.pck",
-  "tamano": 27440336,
-  "sha256": "ccccae5539d19369346fb9bdbd0f35fc0d9aa7e1eb762bf337dcea88d1a441ca",
+  "tamano": 27455088,
+  "sha256": "58742651bf2908a09c97bb6ce862614e93c411c66b9d07dee6e0ab9a4b56a7d3",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Explora el Osario de Rook entre nubes de polvo verde. · Entra por los ojos del cráneo y descubre sus cavernas. · Mina Hueso de Eón y recógelo del suelo en supervivencia. · Hay un recuerdo escondido dentro del cráneo. · En creativo, mantén Shift para triplicar el vuelo rápido. · Viaja a la nebulosa Añil que ves en el cielo nocturno. · Al despegar conservas el impulso del mundo que dejas atrás. · Al caer en la Luna ya no te frena el aire. · Las fases de la Luna y los eclipses cambian la luz. · Conservas el Mundo 6 con tus construcciones y excavaciones.",
+  "notas": "El cráneo de Eón se recorta entre nubes de polvo verde. · Busca un cofre escondido junto al lago del Osario de Rook. · Cada explorador puede sacar su propia fotografía del cofre. · Selecciónala en la barra y mírala en primera persona. · Se conservan el Mundo 6, tus construcciones y tus excavaciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
