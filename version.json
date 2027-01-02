@@ -1,11 +1,11 @@
 {
-  "version": "0.23.139",
+  "version": "0.23.140",
   "pck": "juego.pck",
-  "tamano": 27465568,
-  "sha256": "8eeb10a3ff7769e579abd21c6173c9fcce6f5f86febdee4bc43f5aa344fb9e37",
+  "tamano": 27472672,
+  "sha256": "39bac8fc7ecd09a6b8a433897272aceff989c80d6b8329f834314ed7d1d9b359",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Pulsa F3 y elige un destino con Av Pág o Re Pág. · Para llegar a Eón, sube a 120 km y sigue la flecha dorada. · Centra el círculo hasta que se vuelva turquesa. · Al acercarte a la cuenca, suelta Shift cuando lo indique la guía. · La primera apertura de los cofres ahora es más fluida. · Se conservan el Mundo 6, tus construcciones y tus excavaciones.",
+  "notas": "Desde el espacio, el lado de la Tierra sin Sol queda a oscuras. · El halo azul sigue al Sol también cuando miras desde la Luna. · En cuevas cerradas lleva luz para ver la roca y el agua. · El pico mantiene el avance al seguir picando una misma veta. · Bajó el volumen del hacha y de la caída de los árboles. · El teletransporte con T ahora se organiza en cuatro secciones. · En Planetas elige Tierra, Luna, Cráneo de Eón o Lago de Eón. · Se conservan el Mundo 6, tus construcciones y tus excavaciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
