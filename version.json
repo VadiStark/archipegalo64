@@ -1,11 +1,11 @@
 {
-  "version": "0.23.140",
+  "version": "0.23.141",
   "pck": "juego.pck",
-  "tamano": 27472672,
-  "sha256": "39bac8fc7ecd09a6b8a433897272aceff989c80d6b8329f834314ed7d1d9b359",
+  "tamano": 27474032,
+  "sha256": "bc32d13c6182405ffa26eda5f03721811d5214a4c7ed77df9138dd8050a33f0b",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Desde el espacio, el lado de la Tierra sin Sol queda a oscuras. · El halo azul sigue al Sol también cuando miras desde la Luna. · En cuevas cerradas lleva luz para ver la roca y el agua. · El pico mantiene el avance al seguir picando una misma veta. · Bajó el volumen del hacha y de la caída de los árboles. · El teletransporte con T ahora se organiza en cuatro secciones. · En Planetas elige Tierra, Luna, Cráneo de Eón o Lago de Eón. · Se conservan el Mundo 6, tus construcciones y tus excavaciones.",
+  "notas": "El halo de la Tierra cambia con la luz del Sol y la distancia. · En un eclipse, el borde de la Tierra toma un tono cobrizo. · Los soles lejanos se ven más finos en todo el cielo. · El brillo disminuye con la distancia y es más estable al girar. · Se conservan el Mundo 6, tus construcciones y tus excavaciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
