@@ -1,11 +1,11 @@
 {
-  "version": "0.23.148",
+  "version": "0.23.149",
   "pck": "juego.pck",
-  "tamano": 27509824,
-  "sha256": "6bd86c126ada6a027c62ac15e5fc4fcc2b3ad13d1d0287b2d802dbc84379a1d4",
+  "tamano": 27520480,
+  "sha256": "e8cc68c680acfee26bbc9518ccabda4e04e9930b81f0a62e41ab84b3320b06e6",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Menos trabajo al dibujar el bosque y el horizonte · Preparación de materiales más ligera al entrar · Tu mundo y tus construcciones se conservan",
+  "notas": "Excava en Eón con el mismo ritmo y profundidad que en la Tierra · Mejor apoyo al picar sin volar y menos trabajo al entrar · Se conservan tu mundo y tus construcciones",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
