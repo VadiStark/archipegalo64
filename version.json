@@ -1,11 +1,11 @@
 {
-  "version": "0.23.143",
+  "version": "0.23.144",
   "pck": "juego.pck",
-  "tamano": 27474224,
-  "sha256": "d67be8644138a24ebe7e0b1f0a93134954906c57252d1e13e464c0b8893de05c",
+  "tamano": 27495520,
+  "sha256": "9f5c25558436a6c37afd46132795d2ca28d447ef57c627d8b3a568961e3a9a70",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "F3 responde sin esperar a que se guarden los ajustes. · El juego recuerda el estado de F3 al salir de la partida. · Menos tiempo de carga al preparar los troncos de los árboles. · Se conservan el Mundo 6, tus construcciones y tus excavaciones.",
+  "notas": "Eón ahora atrae a Rook al acercarse desde el espacio. · El cráneo mide 4,83 km de ancho y conserva sus accesos. · Puedes caminar y saltar sobre las superficies de Eón. · El suelo del lago tiene cuatro capas excavables. · El mineral cae y se recoge según la gravedad del lugar. · Se conservan el Mundo 6, tus construcciones y tus excavaciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
