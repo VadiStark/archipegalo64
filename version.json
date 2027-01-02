@@ -1,11 +1,11 @@
 {
-  "version": "0.23.141",
+  "version": "0.23.142",
   "pck": "juego.pck",
-  "tamano": 27474032,
-  "sha256": "bc32d13c6182405ffa26eda5f03721811d5214a4c7ed77df9138dd8050a33f0b",
+  "tamano": 27474336,
+  "sha256": "52ba1621b37c38992e387db0581259943e8cc3a8d7ddeffcbe931797367403f4",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "El halo de la Tierra cambia con la luz del Sol y la distancia. · En un eclipse, el borde de la Tierra toma un tono cobrizo. · Los soles lejanos se ven más finos en todo el cielo. · El brillo disminuye con la distancia y es más estable al girar. · Se conservan el Mundo 6, tus construcciones y tus excavaciones.",
+  "notas": "Entrada más fluida al aparecer cerca de árboles plantados. · Menos esperas al preparar la primera vista y las construcciones. · Se conservan el Mundo 6, tus construcciones y tus excavaciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
