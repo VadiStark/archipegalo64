@@ -1,11 +1,11 @@
 {
-  "version": "0.23.147",
+  "version": "0.23.148",
   "pck": "juego.pck",
-  "tamano": 27509600,
-  "sha256": "35b844a340c070cfe0019418f5179a05e087ae3626ac24f629fbec6598318c1e",
+  "tamano": 27509824,
+  "sha256": "6bd86c126ada6a027c62ac15e5fc4fcc2b3ad13d1d0287b2d802dbc84379a1d4",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Eón muestra el suelo bajo tus pies al caminar sin volar · La cámara respeta las rocas al mirar hacia arriba · Menos tirones al tomar el control en el bosque · Menos caché gráfica en la primera carga · Se conservan el Mundo 6 y tus construcciones",
+  "notas": "Menos trabajo al dibujar el bosque y el horizonte · Preparación de materiales más ligera al entrar · Tu mundo y tus construcciones se conservan",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
