@@ -1,11 +1,11 @@
 {
-  "version": "0.23.138",
+  "version": "0.23.139",
   "pck": "juego.pck",
-  "tamano": 27455088,
-  "sha256": "58742651bf2908a09c97bb6ce862614e93c411c66b9d07dee6e0ab9a4b56a7d3",
+  "tamano": 27465568,
+  "sha256": "8eeb10a3ff7769e579abd21c6173c9fcce6f5f86febdee4bc43f5aa344fb9e37",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "El cráneo de Eón se recorta entre nubes de polvo verde. · Busca un cofre escondido junto al lago del Osario de Rook. · Cada explorador puede sacar su propia fotografía del cofre. · Selecciónala en la barra y mírala en primera persona. · Se conservan el Mundo 6, tus construcciones y tus excavaciones.",
+  "notas": "Pulsa F3 y elige un destino con Av Pág o Re Pág. · Para llegar a Eón, sube a 120 km y sigue la flecha dorada. · Centra el círculo hasta que se vuelva turquesa. · Al acercarte a la cuenca, suelta Shift cuando lo indique la guía. · La primera apertura de los cofres ahora es más fluida. · Se conservan el Mundo 6, tus construcciones y tus excavaciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
