@@ -1,11 +1,11 @@
 {
-  "version": "0.23.146",
+  "version": "0.23.147",
   "pck": "juego.pck",
-  "tamano": 27508144,
-  "sha256": "4ed1049e3045309f7d238a245ba9badaaf3a0687b5919bfb87b2deb43e2635d7",
+  "tamano": 27509600,
+  "sha256": "35b844a340c070cfe0019418f5179a05e087ae3626ac24f629fbec6598318c1e",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Entrada más fluida al cargar zonas con muchos árboles y rocas · El terreno cercano aprovecha el relieve que ya ves a distancia · Menos preparación gráfica al entrar por primera vez · Se conserva el Mundo 6 y tus construcciones",
+  "notas": "Eón muestra el suelo bajo tus pies al caminar sin volar · La cámara respeta las rocas al mirar hacia arriba · Menos tirones al tomar el control en el bosque · Menos caché gráfica en la primera carga · Se conservan el Mundo 6 y tus construcciones",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
