@@ -1,11 +1,11 @@
 {
-  "version": "0.23.142",
+  "version": "0.23.143",
   "pck": "juego.pck",
-  "tamano": 27474336,
-  "sha256": "52ba1621b37c38992e387db0581259943e8cc3a8d7ddeffcbe931797367403f4",
+  "tamano": 27474224,
+  "sha256": "d67be8644138a24ebe7e0b1f0a93134954906c57252d1e13e464c0b8893de05c",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Entrada más fluida al aparecer cerca de árboles plantados. · Menos esperas al preparar la primera vista y las construcciones. · Se conservan el Mundo 6, tus construcciones y tus excavaciones.",
+  "notas": "F3 responde sin esperar a que se guarden los ajustes. · El juego recuerda el estado de F3 al salir de la partida. · Menos tiempo de carga al preparar los troncos de los árboles. · Se conservan el Mundo 6, tus construcciones y tus excavaciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
