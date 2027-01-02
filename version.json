@@ -1,11 +1,11 @@
 {
-  "version": "0.23.144",
+  "version": "0.23.145",
   "pck": "juego.pck",
-  "tamano": 27495520,
-  "sha256": "9f5c25558436a6c37afd46132795d2ca28d447ef57c627d8b3a568961e3a9a70",
+  "tamano": 27505632,
+  "sha256": "c3a91476a9e1126878196e6fa0aedd55084deb0ac5b1bbae15dec21bc1a2dde2",
   "servidor": "3.140.222.166",
   "servidor_nombre": "Estados Unidos",
-  "notas": "Eón ahora atrae a Rook al acercarse desde el espacio. · El cráneo mide 4,83 km de ancho y conserva sus accesos. · Puedes caminar y saltar sobre las superficies de Eón. · El suelo del lago tiene cuatro capas excavables. · El mineral cae y se recoge según la gravedad del lugar. · Se conservan el Mundo 6, tus construcciones y tus excavaciones.",
+  "notas": "Optimizamos la carga del bosque y el dibujo del terreno. · Rook mantiene el rumbo al caminar y mirar hacia abajo en Eón. · Mejoramos el apoyo en bordes, el salto y la caída al excavar. · El hueso del cráneo tiene espesor y se excava por capas. · En supervivencia se gasta aire en el espacio, la Luna y todo Eón. · El tanque de buceo queda para el agua de la Tierra. · Se conservan el Mundo 6, tus construcciones y tus excavaciones.",
   "motor": {
     "Windows": {
       "version": "4.7.2-a64",
